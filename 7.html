@@ -5,6 +5,7 @@
 <meta content="יחידה 7 באלגברה לינארית 1 (20109): מרחבים וקטוריים (לינאריים). 10 אקסיומות המרחב הווקטורי (לינארי) מעל שדה 𝔽, תתי-מרחבים וקריטריון תת-מרחב, מרחב נפרש Sp(S), סכום תתי-מרחבים U+W, סכום ישר U⊕W, חיתוך תתי-מרחבים ותכונותיהם." name="ai-document-summary"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>אלגברה ליניארית 1 (20109) — פרק 7: מרחבים לינאריים (הגדרת המרחב, תכונות בסיסיות, תת־מרחבים, צירופים לינאריים, Sp(K), סכום וסכום ישר, מרחב הפולינומים ומרחב הפונקציות)</title>
 <meta content="פרק 7 באלגברה לינארית 1 (20109) – מרחבים לינאריים: לימוד מעמיק וקולח של כל ההגדרות, המשפטים, הלמות והמסקנות 7.1.1–7.8.6, כל ההוכחות הפורמליות שלב-אחר-שלב, וכל הדוגמאות, השאלות 7.1.1–7.8.5 ומסע השאלות עם סימולציות אינטראקטיביות ייעודיות ב-2D ו-3D." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -503,6 +504,21 @@ svg.bespoke-svg-aid, svg[id^="svg-main-"], #sim-stage-svg{max-width:100%;height:
   100% { box-shadow: 0 0 0 0 rgba(194, 135, 32, 0); }
 }
 .highlight-flash { animation: highlightPulseGold 1.8s ease-out; }
+
+/* YT-VIDEO-SUMMARY-CSS */
+.nav-btn.has-video-btn { padding-left: 4.15rem !important; }
+.video-btn-hint {
+    position: absolute; left: 2.15rem; top: 50%; transform: translateY(-50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.96); color: #dc2626;
+    border: 1px solid #fca5a5; display: flex; align-items: center; justify-content: center;
+    z-index: 20; transition: all 0.18s ease; text-decoration: none;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+.video-btn-hint:hover {
+    background: #dc2626; color: #ffffff; border-color: #b91c1c;
+    transform: translateY(-50%) scale(1.06);
+}
 </style>
 <script src="theme-manager.js"></script>
 <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23e11d48'%3E%3Cpath d='M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v6h6V5H5zm8 0v6h6V5h-6zm6 8h-6v6h6v-6zm-8 6v-6H5v6h6z'/%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/>
@@ -932,40 +948,40 @@ svg.bespoke-svg-aid, svg[id^="svg-main-"], #sim-stage-svg{max-width:100%;height:
 נוסח מדויק מילה־במילה של כל ההגדרות, המשפטים, הלמות והמסקנות בפרק 7, תרשימי SVG וכפתורי סימולציה עגולים.
 </div></div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 7.1 7.2 הגדרת המרחב הלינארי מעל שדה תכונות בסיסיות קיבוציות מוכללת פילוג יחידות האפס והנגדי הפרש וקטורים הגדרה 7.1.1 משפט 7.2.1 משפט 7.2.2 משפט 7.2.3 משפט 7.2.4 הגדרה 7.2.5">
-<button class="nav-btn active-nav" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')" type="button">
+<button class="nav-btn active-nav has-video-btn" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')" type="button">
 <span>📐 1.1 <span class="bidi-ltr" dir="ltr">7.1–7.2</span> הגדרת המרחב ותכונות בסיסיות</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-1', event)" title="10 שאלות תרגול - יחידה 1.1" type="button">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-1', event)" title="10 שאלות תרגול - יחידה 1.1" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=cieX2XNwsJU&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (7.1)" aria-label="סרטון סיכום ב-YouTube (7.1)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 7.3 7.4 תת מרחבים משפט הבוחן חיתוך תת מרחבים צירופים לינאריים תלות לינארית בקבוצה הגדרה 7.3.1 משפט 7.3.2 משפט 7.3.3 הגדרה 7.4.1">
-<button class="nav-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')" type="button">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')" type="button">
 <span>⚡ 1.2 <span class="bidi-ltr" dir="ltr">7.3–7.4</span> תת־מרחבים וצירופים לינאריים</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-2', event)" title="10 שאלות תרגול - יחידה 1.2" type="button">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-2', event)" title="10 שאלות תרגול - יחידה 1.2" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=MF9GnhBkEE0&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (7.2)" aria-label="סרטון סיכום ב-YouTube (7.2)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 7.5 התת מרחב הנפרש Sp(K) קבוצת יוצרים קבוצה פורשת סדרה פורשת מרחב נוצר סופית שוויון מרחבים נפרשים משפט 7.5.1 הגדרה 7.5.2 הגדרה 7.5.3 משפט 7.5.4">
-<button class="nav-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')" type="button">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')" type="button">
 <span>🧭 1.3 <span class="bidi-ltr" dir="ltr">7.5</span> התת־מרחב הנפרש $\text{Sp}(K)$ ויוצרים</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-3', event)" title="10 שאלות תרגול - יחידה 1.3" type="button">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-3', event)" title="10 שאלות תרגול - יחידה 1.3" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=VCzTRLq4gRQ&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (7.3)" aria-label="סרטון סיכום ב-YouTube (7.3)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 7.6 סכום של תת מרחבים איחוד תת מרחבים הגדרה 7.6.1 משפט 7.6.2 הגדרה 7.6.3 משפט 7.6.4 מסקנה 7.6.5">
-<button class="nav-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')" type="button">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')" type="button">
 <span>🔗 1.4 <span class="bidi-ltr" dir="ltr">7.6</span> סכום של תת־מרחבים $(U + W)$</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-4', event)" title="10 שאלות תרגול - יחידה 1.4" type="button">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-4', event)" title="10 שאלות תרגול - יחידה 1.4" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=Q8Pb38AAwtU&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (7.4)" aria-label="סרטון סיכום ב-YouTube (7.4)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 7.7 סכום ישר של תת מרחבים הצגה יחידה משפטי הבוחן לסכום ישר הגדרה 7.7.1 משפט 7.7.2 משפט 7.7.3 הגדרה 7.7.4 משפט 7.7.5 משפט 7.7.6">
-<button class="nav-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')" type="button">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')" type="button">
 <span>💎 1.5 <span class="bidi-ltr" dir="ltr">7.7</span> סכום ישר של תת־מרחבים $(U \oplus W)$</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-5', event)" title="10 שאלות תרגול - יחידה 1.5" type="button">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-5', event)" title="10 שאלות תרגול - יחידה 1.5" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=c_pccQIWBJg&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (7.5)" aria-label="סרטון סיכום ב-YouTube (7.5)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 7.8 מרחב הפולינומים ומרחב הפונקציות פונקציה פולינומיאלית שדה סופי לגראנז הגדרה 7.8.1 משפט 7.8.2 משפט 7.8.3 למה 7.8.4 למה 7.8.5 משפט 7.8.6">
-<button class="nav-btn" id="btn-tab-p1-6" onclick="showTab('tab-p1-6')" type="button">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-6" onclick="showTab('tab-p1-6')" type="button">
 <span>🌟 1.6 <span class="bidi-ltr" dir="ltr">7.8</span> פולינומים $F[x]$ ומרחב הפונקציות $F^F$</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-6', event)" title="10 שאלות תרגול - יחידה 1.6" type="button">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-6', event)" title="10 שאלות תרגול - יחידה 1.6" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=8Xeup4PomHc&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (7.6)" aria-label="סרטון סיכום ב-YouTube (7.6)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 </div>
 <!-- PART 2 IN SIDEBAR -->
@@ -2178,7 +2194,54 @@ $$u - v \;\stackrel{\text{def}}{=}\; u + (-v)$$</div>
 <p class="text-xs md:text-sm text-slate-700 leading-relaxed mt-2.5">פעולת החיסור במרחב לינארי מוגדרת כחיבור עם הווקטור הנגדי, ולכן $u - v = 0$ מתקיים אם ורק אם $u = v$. הגדרה זו מאפשרת לבצע העברת אגפים במשוואות וקטוריות בדיוק כמו במשוואות אלגבריות בשדה.</p>
 </div>
 </article>
-</div></section><section class="tab-content" id="tab-p1-2"><div class="formal-mode-view space-y-6">
+</div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 7.1</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    7.1 7.1–7.2 הגדרת המרחב ותכונות בסיסיות
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=cieX2XNwsJU&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="cieX2XNwsJU"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="7.1 7.1–7.2 הגדרת המרחב ותכונות בסיסיות - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="7.1 7.1–7.2 הגדרת המרחב ותכונות בסיסיות - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+</section><section class="tab-content" id="tab-p1-2"><div class="formal-mode-view space-y-6">
 <div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100 via-[#f8fafc] to-indigo-50 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3">
 <div class="flex items-center gap-3">
 <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0369a1] to-[#0284c7] text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span>
@@ -3071,7 +3134,54 @@ $$\lambda_1 v_1 + \dots + \lambda_n v_n \left(= \sum_{i=1}^n \lambda_i v_i\right
 <p class="text-xs md:text-sm text-slate-700 leading-relaxed mt-2.5">צירוף לינארי הוא תמיד סכום סופי של וקטורים המוכפלים בסקלרים מתוך השדה $F$, וכאשר וקטור $v$ ניתן להצגה כצירוף לינארי של איברים מתוך קבוצה $S$ נאמר ש־$v$ תלוי לינארית ב־$S$. בפרט, וקטור האפס $0_V$ הוא תמיד צירוף לינארי של כל קבוצת וקטורים לא ריקה (עם מקדמים השווים כולם ל־$0$).</p>
 </div>
 </article>
-</div></section><section class="tab-content" id="tab-p1-3"><div class="formal-mode-view space-y-6">
+</div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 7.2</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    7.2 7.3–7.4 תת־מרחבים וצירופים לינאריים
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=MF9GnhBkEE0&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="MF9GnhBkEE0"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="7.2 7.3–7.4 תת־מרחבים וצירופים לינאריים - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="7.2 7.3–7.4 תת־מרחבים וצירופים לינאריים - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+</section><section class="tab-content" id="tab-p1-3"><div class="formal-mode-view space-y-6">
 <div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100 via-[#f8fafc] to-indigo-50 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3">
 <div class="flex items-center gap-3">
 <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0369a1] to-[#0284c7] text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span>
@@ -3925,7 +4035,54 @@ $$\text{Sp}(K) = \text{Sp}(T)$$
 <p class="text-xs md:text-sm text-slate-700 leading-relaxed mt-2.5">במקום לבדוק אינסוף איברים ב־$\text{Sp}(K)$ וב־$\text{Sp}(T)$, תכונת המזעריות ממשפט 7.5.1ב מאפשרת לבדוק רק את איברי הקבוצות היוצרות $K$ ו־$T$ עצמן. מתוצאה זו נובע בין היתר כי פעולות שורה אלמנטריות על מטריצה אינן משנות את מרחב השורות שלה.</p>
 </div>
 </article>
-</div></section><section class="tab-content" id="tab-p1-4"><div class="formal-mode-view space-y-6">
+</div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 7.3</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    7.3 7.5 התת־מרחב הנפרש $\text{Sp}(K)$ ויוצרים
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=VCzTRLq4gRQ&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="VCzTRLq4gRQ"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="7.3 7.5 התת־מרחב הנפרש \text{Sp}(K) ויוצרים - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="7.3 7.5 התת־מרחב הנפרש \text{Sp}(K) ויוצרים - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+</section><section class="tab-content" id="tab-p1-4"><div class="formal-mode-view space-y-6">
 <div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100 via-[#f8fafc] to-indigo-50 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3">
 <div class="flex items-center gap-3">
 <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0369a1] to-[#0284c7] text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span>
@@ -4753,7 +4910,54 @@ $$U_1 + \dots + U_n = \text{Sp}(U_1 \cup \dots \cup U_n)$$</div>
 <p class="text-xs md:text-sm text-slate-700 leading-relaxed mt-2.5">כל תת־מרחב $U_i$ מוכל בסכום על־ידי בחירת וקטור האפס בשאר $n-1$ המקומות ($0 + \dots + u_i + \dots + 0$). מכאן שאיחוד קבוצות היוצרים של $U_1, \dots, U_n$ מהווה קבוצת יוצרים של הסכום $U_1 + \dots + U_n$.</p>
 </div>
 </article>
-</div></section><section class="tab-content" id="tab-p1-5"><div class="formal-mode-view space-y-6">
+</div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 7.4</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    7.4 7.6 סכום של תת־מרחבים $(U + W)$
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=Q8Pb38AAwtU&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="Q8Pb38AAwtU"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="7.4 7.6 סכום של תת־מרחבים (U + W) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="7.4 7.6 סכום של תת־מרחבים (U + W) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+</section><section class="tab-content" id="tab-p1-5"><div class="formal-mode-view space-y-6">
 <div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100 via-[#f8fafc] to-indigo-50 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3">
 <div class="flex items-center gap-3">
 <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0369a1] to-[#0284c7] text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span>
@@ -5777,7 +5981,54 @@ $$W = U_1 \oplus \dots \oplus U_n$$
 <p class="text-xs md:text-sm text-slate-700 leading-relaxed mt-2.5">במקום לחשב $n$ חיתוכים נפרדים לפי משפט 7.7.5, משפט 7.7.6 מאפשר לקחת איבר כללי מכל תת־מרחב, להשוות את סכומם לווקטור האפס $u_1 + \dots + u_n = 0$, ולהוכיח שבהכרח $u_1 = \dots = u_n = 0$.</p>
 </div>
 </article>
-</div></section><section class="tab-content" id="tab-p1-6"><div class="formal-mode-view space-y-6">
+</div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 7.5</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    7.5 7.7 סכום ישר של תת־מרחבים $(U \oplus W)$
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=c_pccQIWBJg&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="c_pccQIWBJg"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="7.5 7.7 סכום ישר של תת־מרחבים (U \oplus W) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="7.5 7.7 סכום ישר של תת־מרחבים (U \oplus W) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+</section><section class="tab-content" id="tab-p1-6"><div class="formal-mode-view space-y-6">
 <div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100 via-[#f8fafc] to-indigo-50 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3">
 <div class="flex items-center gap-3">
 <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0369a1] to-[#0284c7] text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span>
@@ -6717,7 +6968,54 @@ $$f_P(c) = P(c) = a_0 + a_1 c + a_2 c^2 + \dots + a_n c^n \qquad (\forall c \in 
 <p class="text-xs md:text-sm text-slate-700 leading-relaxed mt-2.5">בעוד שמעל $\mathbb{R}$ תת־מרחב הפונקציות הפולינומיאליות הוא חלק קטן ממרחב כל הפונקציות $\mathbb{R}^\mathbb{R}$, מעל שדה סופי $F = \{a_1, \dots, a_n\}$ כל פונקציה $f : F \to F$ ניתנת לכתיבה כסכום של $n$ פונקציות נקודתיות מלמה 7.8.5, ולכן היא פולינומיאלית (וניתן לייצגה על־ידי פולינום ממעלה קטנה מ־$n$).</p>
 </div>
 </article>
-</div></section><section class="tab-content" id="tab-p2-1"><div class="formal-mode-view space-y-6">
+</div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 7.6</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    7.6 7.8 פולינומים $F[x]$ ומרחב הפונקציות $F^F$
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=8Xeup4PomHc&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="8Xeup4PomHc"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="7.6 7.8 פולינומים F[x] ומרחב הפונקציות F^F - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="7.6 7.8 פולינומים F[x] ומרחב הפונקציות F^F - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+</section><section class="tab-content" id="tab-p2-1"><div class="formal-mode-view space-y-6">
 <div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100 via-[#f8fafc] to-indigo-50 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3">
 <div class="flex items-center gap-3">
 <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0369a1] to-[#0284c7] text-white flex items-center justify-center font-black text-xl shadow-sm">ב'</span>
@@ -15741,6 +16039,7 @@ window.EYELEVEL_NAV_LABELS = {
 window.currentStudyMode = 'formal';
 window._modeToastTimer = null;
 window.setStudyMode = function(mode, silent) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   if (!window.STUDY_MODE_CONFIG[mode]) mode = 'formal';
   window.currentStudyMode = mode;
   document.body.setAttribute('data-study-mode', mode);
@@ -16578,6 +16877,7 @@ window.ALL_TAB_IDS = [
   'tab-lexicon'
 ];
 window.showTab = function(tabId, targetCardId) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   const allTabs = document.querySelectorAll('.tab-content');
   allTabs.forEach(t => {
     t.classList.remove('active');
@@ -16896,6 +17196,7 @@ window.nextTab = function() {
 };
 const _ch7OrigSetStudyMode = window.setStudyMode;
 window.setStudyMode = function(mode, silent) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   const m = ['formal', 'eyelevel', 'theorems'].includes(mode) ? mode : 'formal';
   if (typeof _ch7OrigSetStudyMode === 'function') {
     _ch7OrigSetStudyMode(m, true);
@@ -18202,5 +18503,79 @@ document.addEventListener('DOMContentLoaded', () => {
     <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js'
         data-cf-beacon='{"token": "992d4a3d73ba4c19a67f30e955491f0e"}'></script>
     <!-- End Cloudflare Web Analytics -->
+
+
+<script id="yt-summary-video-script">
+/* YT-VIDEO-SUMMARY-JS */
+function pauseAllSummaryVideos() {
+    document.querySelectorAll('.yt-summary-iframe').forEach(frame => {
+        try {
+            if (frame.contentWindow) {
+                frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*');
+            }
+        } catch (e) {}
+    });
+}
+
+function initYouTubeSummaryPlayers() {
+    const isHttpOrigin = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+        && window.location.origin && window.location.origin !== 'null';
+
+    document.querySelectorAll('.yt-player-slot[data-yt-id]').forEach(slot => {
+        const videoId = slot.getAttribute('data-yt-id');
+        const listId = slot.getAttribute('data-yt-list') || '';
+        const title = slot.getAttribute('data-yt-title') || 'סרטון סיכום';
+        const watchUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId) + (listId ? '&list=' + encodeURIComponent(listId) : '');
+        const iframe = slot.querySelector('.yt-summary-iframe');
+
+        if (isHttpOrigin && iframe) {
+            const params = new URLSearchParams({
+                rel: '0',
+                enablejsapi: '1',
+                origin: window.location.origin
+            });
+            iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            if (!iframe.getAttribute('src')) {
+                iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?' + params.toString();
+            }
+        } else if (!isHttpOrigin && !slot.dataset.ytFallbackReady) {
+            slot.dataset.ytFallbackReady = '1';
+            slot.innerHTML = '';
+            const link = document.createElement('a');
+            link.href = watchUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.className = 'group absolute inset-0 block w-full h-full overflow-hidden';
+            link.title = title;
+
+            const img = document.createElement('img');
+            img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/maxresdefault.jpg';
+            img.alt = title;
+            img.className = 'w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-300';
+            img.onerror = function() {
+                if (!this.dataset.fb) {
+                    this.dataset.fb = '1';
+                    this.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
+                }
+            };
+
+            const overlay = document.createElement('div');
+            overlay.className = 'absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/10 flex flex-col items-center justify-center p-4';
+            overlay.innerHTML = '<div class="w-16 h-12 md:w-20 md:h-14 rounded-2xl bg-red-600/95 group-hover:bg-red-600 group-hover:scale-110 text-white flex items-center justify-center shadow-2xl transition-all duration-200"><svg viewBox="0 0 24 24" class="w-8 h-8 md:w-10 md:h-10" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg></div><div class="mt-3 px-3 py-1 rounded-full bg-black/75 backdrop-blur-xs text-white text-xs font-bold border border-white/20 text-center">צפייה ב-YouTube</div>';
+
+            link.appendChild(img);
+            link.appendChild(overlay);
+            slot.appendChild(link);
+        }
+    });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initYouTubeSummaryPlayers);
+} else {
+    initYouTubeSummaryPlayers();
+}
+</script>
+
 </body>
 </html>

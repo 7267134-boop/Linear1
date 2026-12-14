@@ -5,6 +5,7 @@
 <meta content="יחידה 10 באלגברה לינארית 1 (20109): ייצוג העתקות באמצעות מטריצות. מטריצה מייצגת של העתקה ביחס לבסיסים [T]₈ᶜ, פעולות על העתקות ומטריצות מייצגות, מטריצת מעבר מבסיס לבסיס P, דמיון מטריצות B = P⁻¹AP, עקבה ודרגה של העתקה ליניארית, קשר בין הפיכות העתקה להפיכות מטריצה מייצגת." name="ai-document-summary"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>אלגברה ליניארית 1 (20109) — פרק 10: ייצוג העתקות באמצעות מטריצות | מערכת למידה, הוכחות, תרגילים וסימולציות אינטראקטיביות</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -1109,6 +1110,21 @@ body[data-study-mode="theorems"] #main-content {
   line-height: 1.65;
 }
 
+
+/* YT-VIDEO-SUMMARY-CSS */
+.nav-btn.has-video-btn { padding-left: 4.15rem !important; }
+.video-btn-hint {
+    position: absolute; left: 2.15rem; top: 50%; transform: translateY(-50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.96); color: #dc2626;
+    border: 1px solid #fca5a5; display: flex; align-items: center; justify-content: center;
+    z-index: 20; transition: all 0.18s ease; text-decoration: none;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+.video-btn-hint:hover {
+    background: #dc2626; color: #ffffff; border-color: #b91c1c;
+    transform: translateY(-50%) scale(1.06);
+}
 </style>
 <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23e11d48'%3E%3Cpath d='M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v6h6V5H5zm8 0v6h6V5h-6zm6 8h-6v6h6v-6zm-8 6v-6H5v6h6z'/%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/>
 <style id="chapter-palette-style">
@@ -1399,28 +1415,28 @@ article[id^="recall-"] .badge-p2 {
 <div class="nav-group-desc" id="sidebar-group-desc-1">כל ההגדרות, הטענות, הלמות והמשפטים 10.1–10.7 עם הסבר אינטואיטיבי, איורי SVG וכפתורי סימולציה עגולים.</div>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 1.1 10.1 המטריצה המייצגת העתקה לינארית הגדרה 10.1.1 טענה 10.1.2 טענה 10.1.3 משפט 10.1.4 משפט 10.1.5 דרגה תמונה">
-<button class="nav-btn active-nav" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')" type="button"><span>🏛️ 1.1 המטריצה המייצגת העתקה לינארית (10.1)</span></button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.1: המטריצה המייצגת העתקה לינארית ודרגתה (הגדרה 10.1.1 – משפט 10.1.5)" onclick="showQuestions('tab-p1-1', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.1: המטריצה המייצגת העתקה לינארית ודרגתה (הגדרה 10.1.1 – משפט 10.1.5)" type="button">❓</button>
+<button class="nav-btn active-nav has-video-btn" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')" type="button"><span>🏛️ 1.1 המטריצה המייצגת העתקה לינארית (10.1)</span></button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.1: המטריצה המייצגת העתקה לינארית ודרגתה (הגדרה 10.1.1 – משפט 10.1.5)" onclick="showQuestions('tab-p1-1', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.1: המטריצה המייצגת העתקה לינארית ודרגתה (הגדרה 10.1.1 – משפט 10.1.5)" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=ZpbPdgVkluc&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (10.1)" aria-label="סרטון סיכום ב-YouTube (10.1)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 1.2 10.2 הקואורדינטות של וקטור ושל תמונתו משפט 10.2.1 העתקת הכפל במטריצה">
-<button class="nav-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')" type="button"><span>🎯 1.2 הקואורדינטות של וקטור ושל תמונתו (10.2)</span></button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.2: הקואורדינטות של וקטור ושל תמונתו (משפט 10.2.1 והעתקת הכפל T_A)" onclick="showQuestions('tab-p1-2', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.2: הקואורדינטות של וקטור ושל תמונתו (משפט 10.2.1 והעתקת הכפל T_A)" type="button">❓</button>
+<button class="nav-btn has-video-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')" type="button"><span>🎯 1.2 הקואורדינטות של וקטור ושל תמונתו (10.2)</span></button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.2: הקואורדינטות של וקטור ושל תמונתו (משפט 10.2.1 והעתקת הכפל T_A)" onclick="showQuestions('tab-p1-2', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.2: הקואורדינטות של וקטור ושל תמונתו (משפט 10.2.1 והעתקת הכפל T_A)" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=4bj2OypC4Xk&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (10.2)" aria-label="סרטון סיכום ב-YouTube (10.2)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 1.3 10.3 סכום כפל בסקלר והאיזומורפיזם Hom(V,W) טענה 10.3.1 משפט 10.3.2 מסקנה 10.3.3">
-<button class="nav-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')" type="button"><span>🔗 1.3 סכום, כפל בסקלר והאיזומורפיזם $\operatorname{Hom}(V,W) \cong M_{m\times n}(F)$ (10.3)</span></button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.3: סכום, כפל בסקלר והאיזומורפיזם Hom(V,W) ≅ M_{m×n}(F)" onclick="showQuestions('tab-p1-3', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.3: סכום, כפל בסקלר והאיזומורפיזם Hom(V,W) ≅ M_{m×n}(F)" type="button">❓</button>
+<button class="nav-btn has-video-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')" type="button"><span>🔗 1.3 סכום, כפל בסקלר והאיזומורפיזם $\operatorname{Hom}(V,W) \cong M_{m\times n}(F)$ (10.3)</span></button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.3: סכום, כפל בסקלר והאיזומורפיזם Hom(V,W) ≅ M_{m×n}(F)" onclick="showQuestions('tab-p1-3', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.3: סכום, כפל בסקלר והאיזומורפיזם Hom(V,W) ≅ M_{m×n}(F)" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=7CYvkG01RIc&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (10.3)" aria-label="סרטון סיכום ב-YouTube (10.3)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 1.4 10.4 10.5 מכפלת העתקות הרכבה הפיכות ומסקנות מן ההתאמה משפט 10.4.1 משפט 10.4.2">
-<button class="nav-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')" type="button"><span>⛓️ 1.4 מכפלת העתקות, הפיכות ומסקנות מן ההתאמה (10.4–10.5)</span></button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיפים 10.4–10.5: מכפלת העתקות, הפיכות ומסקנות מן ההתאמה" onclick="showQuestions('tab-p1-4', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיפים 10.4–10.5: מכפלת העתקות, הפיכות ומסקנות מן ההתאמה" type="button">❓</button>
+<button class="nav-btn has-video-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')" type="button"><span>⛓️ 1.4 מכפלת העתקות, הפיכות ומסקנות מן ההתאמה (10.4–10.5)</span></button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיפים 10.4–10.5: מכפלת העתקות, הפיכות ומסקנות מן ההתאמה" onclick="showQuestions('tab-p1-4', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיפים 10.4–10.5: מכפלת העתקות, הפיכות ומסקנות מן ההתאמה" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=9RNjeuY05Mw&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (10.4)" aria-label="סרטון סיכום ב-YouTube (10.4)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 1.5 10.6 השפעת שינוי הבסיס על המטריצה המייצגת מטריצת מעבר משפט 10.6.1 למה 10.6.2">
-<button class="nav-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')" type="button"><span>🔄 1.5 השפעת שינוי הבסיס על המטריצה המייצגת (10.6)</span></button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.6: השפעת שינוי הבסיס על המטריצה המייצגת (משפט 10.6.1)" onclick="showQuestions('tab-p1-5', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.6: השפעת שינוי הבסיס על המטריצה המייצגת (משפט 10.6.1)" type="button">❓</button>
+<button class="nav-btn has-video-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')" type="button"><span>🔄 1.5 השפעת שינוי הבסיס על המטריצה המייצגת (10.6)</span></button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.6: השפעת שינוי הבסיס על המטריצה המייצגת (משפט 10.6.1)" onclick="showQuestions('tab-p1-5', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.6: השפעת שינוי הבסיס על המטריצה המייצגת (משפט 10.6.1)" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=8G8mcBNLXao&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (10.5)" aria-label="סרטון סיכום ב-YouTube (10.5)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 1.6 10.7 דמיון מטריצות עקבה ודטרמיננטה של העתקה הגדרה 10.7.1 משפט 10.7.2 טענה 10.7.3 הגדרה 10.7.4 טענה 10.7.5 למה 10.7.6 הגדרה 10.7.7">
-<button class="nav-btn" id="btn-tab-p1-6" onclick="showTab('tab-p1-6')" type="button"><span>💎 1.6 דמיון מטריצות, עקבה ודטרמיננטה של העתקה (10.7)</span></button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.7: דמיון מטריצות, עקבה ודטרמיננטה של העתקה לינארית" onclick="showQuestions('tab-p1-6', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.7: דמיון מטריצות, עקבה ודטרמיננטה של העתקה לינארית" type="button">❓</button>
+<button class="nav-btn has-video-btn" id="btn-tab-p1-6" onclick="showTab('tab-p1-6')" type="button"><span>💎 1.6 דמיון מטריצות, עקבה ודטרמיננטה של העתקה (10.7)</span></button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white border border-indigo-300 text-indigo-800 text-xs flex items-center justify-center transition shadow-xs z-20 cursor-pointer" data-quiz-title="סעיף 10.7: דמיון מטריצות, עקבה ודטרמיננטה של העתקה לינארית" onclick="showQuestions('tab-p1-6', this.dataset.quizTitle, event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - סעיף 10.7: דמיון מטריצות, עקבה ודטרמיננטה של העתקה לינארית" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=_HdWipI9NJc&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (10.6)" aria-label="סרטון סיכום ב-YouTube (10.6)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 </div>
 <hr class="part-divider"/>
@@ -2217,6 +2233,53 @@ $$\dim(\operatorname{Ker} T) = n - \rho\big([T]^B_C\big)$$
 
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 10.1</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    10.1 המטריצה המייצגת העתקה לינארית (10.1)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=ZpbPdgVkluc&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="ZpbPdgVkluc"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="10.1 המטריצה המייצגת העתקה לינארית (10.1) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="10.1 המטריצה המייצגת העתקה לינארית (10.1) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-2')" title="מעבר לתת-הפרק הבא: 1.2 הקואורדינטות של וקטור ושל תמונתו (10.2)" type="button">
 <span>הבא: 1.2 הקואורדינטות של וקטור ושל תמונתו (10.2)</span>
@@ -2550,6 +2613,53 @@ $$[T(v)]_C = [T]^B_C [v]_B$$</div>
 
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 10.2</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    10.2 הקואורדינטות של וקטור ושל תמונתו (10.2)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=4bj2OypC4Xk&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="4bj2OypC4Xk"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="10.2 הקואורדינטות של וקטור ושל תמונתו (10.2) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="10.2 הקואורדינטות של וקטור ושל תמונתו (10.2) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-3')" title="מעבר לתת-הפרק הבא: 1.3 סכום, כפל בסקלר והאיזומורפיזם Hom(V,W) ≅ M_{m×n}(F) (10.3)" type="button">
 <span>הבא: 1.3 סכום, כפל בסקלר והאיזומורפיזם Hom(V,W) ≅ M_{m×n}(F) (10.3)</span>
@@ -2965,6 +3075,53 @@ $$\dim \operatorname{Hom}(V, W) = (\dim V) \cdot (\dim W) = n \cdot m$$</div></d
 
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 10.3</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    10.3 סכום, כפל בסקלר והאיזומורפיזם $\operatorname{Hom}(V,W) \cong M_{m\times n}(F)$ (10.3)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=7CYvkG01RIc&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="7CYvkG01RIc"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="10.3 סכום, כפל בסקלר והאיזומורפיזם \operatorname{Hom}(V,W) \cong M_{m\times n}(F) (10.3) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="10.3 סכום, כפל בסקלר והאיזומורפיזם \operatorname{Hom}(V,W) \cong M_{m\times n}(F) (10.3) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-4')" title="מעבר לתת-הפרק הבא: 1.4 מכפלת העתקות, הפיכות ומסקנות מן ההתאמה (10.4–10.5)" type="button">
 <span>הבא: 1.4 מכפלת העתקות, הפיכות ומסקנות מן ההתאמה (10.4–10.5)</span>
@@ -3542,6 +3699,53 @@ $$\big([T]^B_C\big)^{-1} = [T^{-1}]^C_B$$</div></div>
 
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 10.4</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    10.4 מכפלת העתקות, הפיכות ומסקנות מן ההתאמה (10.4–10.5)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=9RNjeuY05Mw&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="9RNjeuY05Mw"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="10.4 מכפלת העתקות, הפיכות ומסקנות מן ההתאמה (10.4–10.5) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="10.4 מכפלת העתקות, הפיכות ומסקנות מן ההתאמה (10.4–10.5) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-5')" title="מעבר לתת-הפרק הבא: 1.5 השפעת שינוי הבסיס על המטריצה המייצגת (10.6)" type="button">
 <span>הבא: 1.5 השפעת שינוי הבסיס על המטריצה המייצגת (10.6)</span>
@@ -4037,6 +4241,53 @@ $$M = \Big[\; [v'_1]_B \;\Big|\; [v'_2]_B \;\Big|\; \cdots \;\Big|\; [v'_n]_B \;
 
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 10.5</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    10.5 השפעת שינוי הבסיס על המטריצה המייצגת (10.6)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=8G8mcBNLXao&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="8G8mcBNLXao"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="10.5 השפעת שינוי הבסיס על המטריצה המייצגת (10.6) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="10.5 השפעת שינוי הבסיס על המטריצה המייצגת (10.6) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-6')" title="מעבר לתת-הפרק הבא: 1.6 דמיון מטריצות, עקבה ודטרמיננטה של העתקה (10.7)" type="button">
 <span>הבא: 1.6 דמיון מטריצות, עקבה ודטרמיננטה של העתקה (10.7)</span>
@@ -4793,6 +5044,53 @@ $$\operatorname{tr}(B) = \operatorname{tr}((M^{-1} A) M) = \operatorname{tr}(A (
 
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 10.6</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    10.6 דמיון מטריצות, עקבה ודטרמיננטה של העתקה (10.7)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=_HdWipI9NJc&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="_HdWipI9NJc"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="10.6 דמיון מטריצות, עקבה ודטרמיננטה של העתקה (10.7) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="10.6 דמיון מטריצות, עקבה ודטרמיננטה של העתקה (10.7) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p2-1')" title="מעבר לתת-הפרק הבא: 2.1 הוכחות המטריצה המייצגת ודרגת ההעתקה (10.1)" type="button">
 <span>הבא: 2.1 הוכחות המטריצה המייצגת ודרגת ההעתקה (10.1)</span>
@@ -19450,6 +19748,7 @@ window.ensureTabVisualsRendered = function(secEl) {
 };
 
 window.showTab = function(tabId) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   if (!tabId) return;
   const targetSec = document.getElementById(tabId);
   if (!targetSec) return;
@@ -19694,6 +19993,7 @@ const _MODE_BADGE_MAP10 = {
 };
 
 window.setStudyMode = function(mode, silent) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   const m = ['formal', 'eyelevel', 'theorems'].includes(mode) ? mode : 'formal';
   window.currentStudyMode = m;
   document.body.setAttribute('data-study-mode', m);
@@ -19873,5 +20173,79 @@ document.addEventListener('keydown', function(e) {
     <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js'
         data-cf-beacon='{"token": "992d4a3d73ba4c19a67f30e955491f0e"}'></script>
     <!-- End Cloudflare Web Analytics -->
+
+
+<script id="yt-summary-video-script">
+/* YT-VIDEO-SUMMARY-JS */
+function pauseAllSummaryVideos() {
+    document.querySelectorAll('.yt-summary-iframe').forEach(frame => {
+        try {
+            if (frame.contentWindow) {
+                frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*');
+            }
+        } catch (e) {}
+    });
+}
+
+function initYouTubeSummaryPlayers() {
+    const isHttpOrigin = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+        && window.location.origin && window.location.origin !== 'null';
+
+    document.querySelectorAll('.yt-player-slot[data-yt-id]').forEach(slot => {
+        const videoId = slot.getAttribute('data-yt-id');
+        const listId = slot.getAttribute('data-yt-list') || '';
+        const title = slot.getAttribute('data-yt-title') || 'סרטון סיכום';
+        const watchUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId) + (listId ? '&list=' + encodeURIComponent(listId) : '');
+        const iframe = slot.querySelector('.yt-summary-iframe');
+
+        if (isHttpOrigin && iframe) {
+            const params = new URLSearchParams({
+                rel: '0',
+                enablejsapi: '1',
+                origin: window.location.origin
+            });
+            iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            if (!iframe.getAttribute('src')) {
+                iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?' + params.toString();
+            }
+        } else if (!isHttpOrigin && !slot.dataset.ytFallbackReady) {
+            slot.dataset.ytFallbackReady = '1';
+            slot.innerHTML = '';
+            const link = document.createElement('a');
+            link.href = watchUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.className = 'group absolute inset-0 block w-full h-full overflow-hidden';
+            link.title = title;
+
+            const img = document.createElement('img');
+            img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/maxresdefault.jpg';
+            img.alt = title;
+            img.className = 'w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-300';
+            img.onerror = function() {
+                if (!this.dataset.fb) {
+                    this.dataset.fb = '1';
+                    this.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
+                }
+            };
+
+            const overlay = document.createElement('div');
+            overlay.className = 'absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/10 flex flex-col items-center justify-center p-4';
+            overlay.innerHTML = '<div class="w-16 h-12 md:w-20 md:h-14 rounded-2xl bg-red-600/95 group-hover:bg-red-600 group-hover:scale-110 text-white flex items-center justify-center shadow-2xl transition-all duration-200"><svg viewBox="0 0 24 24" class="w-8 h-8 md:w-10 md:h-10" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg></div><div class="mt-3 px-3 py-1 rounded-full bg-black/75 backdrop-blur-xs text-white text-xs font-bold border border-white/20 text-center">צפייה ב-YouTube</div>';
+
+            link.appendChild(img);
+            link.appendChild(overlay);
+            slot.appendChild(link);
+        }
+    });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initYouTubeSummaryPlayers);
+} else {
+    initYouTubeSummaryPlayers();
+}
+</script>
+
 </body>
 </html>

@@ -5,6 +5,7 @@
 <meta content="יחידה 6 באלגברה ליניארית 1 (20109): שדה המרוכבים ℂ. יחידה מדומה i, פעולות חשבון במספרים מרוכבים, צמוד מרוכב, מישור גאוס, הצגה קוטבית (פולרית) r·cis(θ), משפט דה-מואבר, שורשי יחידה ושורשים מרוכבים מסדר n, המשפט היסודי של האלגברה ופירוק פולינומים מעל ℝ ומעל ℂ." name="ai-document-summary"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>אלגברה ליניארית 1 (20109) — פרק 6: שדה המספרים המרוכבים ופולינומים</title>
 <meta content="פרק 6 באלגברה ליניארית 1 (20109): לימוד מעמיק ומדויק של כל ההגדרות, הטענות, הלמות, המסקנות והמשפטים 6.1–6.11, כל ההוכחות הפורמליות שלב-אחר-שלב, וכל הדוגמאות, השאלות ומסע השאלות עם סימולציות אינטראקטיביות דו-ממדיות ותלת-ממדיות ייעודיות." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -1515,6 +1516,21 @@ border-color: #0284c7;
 transform: translateY(-2px);
 box-shadow: 0 6px 14px rgba(14, 165, 233, 0.22);
 }
+
+/* YT-VIDEO-SUMMARY-CSS */
+.nav-btn.has-video-btn { padding-left: 4.15rem !important; }
+.video-btn-hint {
+    position: absolute; left: 2.15rem; top: 50%; transform: translateY(-50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.96); color: #dc2626;
+    border: 1px solid #fca5a5; display: flex; align-items: center; justify-content: center;
+    z-index: 20; transition: all 0.18s ease; text-decoration: none;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+.video-btn-hint:hover {
+    background: #dc2626; color: #ffffff; border-color: #b91c1c;
+    transform: translateY(-50%) scale(1.06);
+}
 </style>
 <script src="theme-manager.js"></script>
 <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23e11d48'%3E%3Cpath d='M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v6h6V5H5zm8 0v6h6V5h-6zm6 8h-6v6h6v-6zm-8 6v-6H5v6h6z'/%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/>
@@ -2186,40 +2202,40 @@ padding: 0.5rem !important;
 כל ההגדרות, הטענות, הלמות, המסקנות והמשפטים בפרק 6 עם הסבר מעמיק, תרשימי SVG וכפתורי סימולציה עגולים.
 </div></div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 6.1 6.2 תת שדה שדה הרחבה רציונליים שורש 2 מספרים מרוכבים הגדרה 6.1.1 הגדרה 6.1.2 טענה 6.1.3 טענה 6.1.4 משפט 6.1.5 משפט 6.1.6 טענה 6.1.7 טענה 6.2.1 הגדרה 6.2.2 טענה 6.2.3">
-<button class="nav-btn active-nav" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')">
+<button class="nav-btn active-nav has-video-btn" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')">
 <span>🌐 1.1 הרחבת שדות ובניית שדה המרוכבים (6.1–6.2)</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-1', '6.1–6.2 הרחבת שדות ובניית שדה המספרים המרוכבים ℂ', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.1">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-1', '6.1–6.2 הרחבת שדות ובניית שדה המספרים המרוכבים ℂ', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.1">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=ZVeevXLO3eQ&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.1)" aria-label="סרטון סיכום ב-YouTube (6.1)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 6.3 6.4 חלק ממשי חלק מדומה Re Im מישור מרוכב צמוד ערך מוחלט אי שוויון המשולש הופכי חילוק הגדרה 6.3.1 הגדרה 6.4.1 משפט 6.4.2 הגדרה 6.4.3 משפט 6.4.4 משפט 6.4.5 טענה 6.4.6">
-<button class="nav-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')">
 <span>🪞 1.2 חלק ממשי/מדומה, צמוד וערך מוחלט (6.3–6.4)</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-2', '6.3–6.4 החלק הממשי והמדומה, המישור המרוכב, הצמוד והערך המוחלט', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.2">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-2', '6.3–6.4 החלק הממשי והמדומה, המישור המרוכב, הצמוד והערך המוחלט', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.2">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=51sHuCjETTc&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.2)" aria-label="סרטון סיכום ב-YouTube (6.2)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 6.5 6.6 הצגה קוטבית שיעורים קוטביים ארגומנט הצגה טריגונומטרית כלל המכפלה נוסחת דה מואבר שורשי היחידה שורשים של מספר מרוכב מצולע משוכלל">
-<button class="nav-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')">
 <span>🧭 1.3 הצגה קוטבית, דה-מואבר ושורשי יחידה (6.5–6.6)</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-3', '6.5–6.6 ההצגה הקוטבית והטריגונומטרית, נוסחת דה-מואבר ושורשים של מספר מרוכב', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.3">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-3', '6.5–6.6 ההצגה הקוטבית והטריגונומטרית, נוסחת דה-מואבר ושורשים של מספר מרוכב', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.3">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=MU8XqZ_Q4Bw&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.3)" aria-label="סרטון סיכום ב-YouTube (6.3)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 6.7 פולינום שוויון פולינומים מעלת פולינום פולינום האפס סכום פולינומים כפל פולינומים מקדם עליון פולינום מתוקן הצבה בפולינום שורש של פולינום הגדרה 6.7.1 6.7.2 6.7.3 6.7.4 6.7.5 6.7.6 6.7.7 6.7.8 6.7.9 6.7.10 6.7.11 6.7.12 6.7.13 6.7.14">
-<button class="nav-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')">
 <span>📜 1.4 פולינומים, מעלה, כפל, הצבה ושורשים (6.7)</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-4', '6.7 פולינומים מעל שדה F[x]: מעלה, פעולות אלגבריות, הצבה ושורשים', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.4">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-4', '6.7 פולינומים מעל שדה F[x]: מעלה, פעולות אלגבריות, הצבה ושורשים', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.4">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=vuA8KpmSzGo&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.4)" aria-label="סרטון סיכום ב-YouTube (6.4)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 6.8 6.9 חילוק פולינומים עם שארית מנה שארית למת בזו שורש מחלק לכל היותר n שורשים שדה אינסופי המשפט היסודי של האלגברה גאוס ריבוי של שורש שורש פשוט שורש מרובה פירוק לגורמים משפט 6.8.1 למה 6.8.2 מסקנה 6.8.3 מסקנה 6.8.4 משפט 6.9.1 למה 6.9.2 למה 6.9.3 למה 6.9.4 הגדרה 6.9.5 למה 6.9.6 טענה 6.9.7 משפט 6.9.8">
-<button class="nav-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')">
 <span>➗ 1.5 חילוק פולינומים, המשפט היסודי וריבוי שורשים (6.8–6.9)</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-5', '6.8–6.9 חילוק פולינומים עם שארית, המשפט היסודי של האלגברה וריבוי שורשים', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.5">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-5', '6.8–6.9 חילוק פולינומים עם שארית, המשפט היסודי של האלגברה וריבוי שורשים', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.5">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=bDalT1-PPkY&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.5)" aria-label="סרטון סיכום ב-YouTube (6.5)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 <div class="relative group/nav nav-item-row" data-keywords="חלק א 6.10 6.11 שורשים רציונליים הלמה של גאוס מקדמים שלמים שבר מצומצם זרים מקדם חופשי מקדם עליון נגזרת של פולינום נגזרת פורמלית כלל המכפלה שורש פשוט שורש מרובה טענה 6.10.1 טענה 6.10.2 טענה 6.10.3 הגדרה 6.11.1 טענה 6.11.2 טענה 6.11.3 טענה 6.11.4 טענה 6.11.5">
-<button class="nav-btn" id="btn-tab-p1-6" onclick="showTab('tab-p1-6')">
+<button class="nav-btn has-video-btn" id="btn-tab-p1-6" onclick="showTab('tab-p1-6')">
 <span>🔍 1.6 שורשים רציונליים והנגזרת של פולינום (6.10–6.11)</span>
 </button>
-<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-6', '6.10–6.11 שורשים רציונליים (הלמה של גאוס) והנגזרת הפורמלית של פולינום', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.6">❓</button>
+<button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-sky-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-6', '6.10–6.11 שורשים רציונליים (הלמה של גאוס) והנגזרת הפורמלית של פולינום', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות - יחידה 1.6">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=DOUQ1DYwpks&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (6.6)" aria-label="סרטון סיכום ב-YouTube (6.6)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a>
 </div>
 </div>
 <!-- PART 2 IN SIDEBAR -->
@@ -3364,6 +3380,53 @@ padding: 0.5rem !important;
 </article>
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 6.1</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    6.1 הרחבת שדות ובניית שדה המרוכבים (6.1–6.2)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=ZVeevXLO3eQ&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="ZVeevXLO3eQ"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="6.1 הרחבת שדות ובניית שדה המרוכבים (6.1–6.2) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.1 הרחבת שדות ובניית שדה המרוכבים (6.1–6.2) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-2')" title="מעבר אל הבא: 1.2 חלק ממשי/מדומה, צמוד וערך מוחלט (6.3–6.4)" type="button">
 <span>הבא: 1.2 חלק ממשי/מדומה, צמוד וערך מוחלט (6.3–6.4)</span>
@@ -4122,6 +4185,53 @@ padding: 0.5rem !important;
 </article>
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 6.2</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    6.2 חלק ממשי/מדומה, צמוד וערך מוחלט (6.3–6.4)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=51sHuCjETTc&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="51sHuCjETTc"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="6.2 חלק ממשי/מדומה, צמוד וערך מוחלט (6.3–6.4) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.2 חלק ממשי/מדומה, צמוד וערך מוחלט (6.3–6.4) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-3')" title="מעבר אל הבא: 1.3 הצגה קוטבית, נוסחת דה-מואבר ושורשי יחידה (6.5–6.6)" type="button">
 <span>הבא: 1.3 הצגה קוטבית, נוסחת דה-מואבר ושורשי יחידה (6.5–6.6)</span>
@@ -4767,6 +4877,53 @@ padding: 0.5rem !important;
 </article>
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 6.3</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    6.3 הצגה קוטבית, דה-מואבר ושורשי יחידה (6.5–6.6)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=MU8XqZ_Q4Bw&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="MU8XqZ_Q4Bw"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="6.3 הצגה קוטבית, דה-מואבר ושורשי יחידה (6.5–6.6) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.3 הצגה קוטבית, דה-מואבר ושורשי יחידה (6.5–6.6) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-4')" title="מעבר אל הבא: 1.4 פולינומים מעל שדה $F[x]$: מעלה, כפל ושורשים (6.7)" type="button">
 <span>הבא: 1.4 פולינומים מעל שדה $F[x]$: מעלה, כפל ושורשים (6.7)</span>
@@ -6064,6 +6221,53 @@ padding: 0.5rem !important;
 </article>
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 6.4</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    6.4 פולינומים, מעלה, כפל, הצבה ושורשים (6.7)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=vuA8KpmSzGo&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="vuA8KpmSzGo"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="6.4 פולינומים, מעלה, כפל, הצבה ושורשים (6.7) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.4 פולינומים, מעלה, כפל, הצבה ושורשים (6.7) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-5')" title="מעבר אל הבא: 1.5 חילוק עם שארית, המשפט היסודי וריבוי שורשים (6.8–6.9)" type="button">
 <span>הבא: 1.5 חילוק עם שארית, המשפט היסודי וריבוי שורשים (6.8–6.9)</span>
@@ -7293,6 +7497,53 @@ padding: 0.5rem !important;
 </article>
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 6.5</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    6.5 חילוק פולינומים, המשפט היסודי וריבוי שורשים (6.8–6.9)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=bDalT1-PPkY&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="bDalT1-PPkY"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="6.5 חילוק פולינומים, המשפט היסודי וריבוי שורשים (6.8–6.9) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.5 חילוק פולינומים, המשפט היסודי וריבוי שורשים (6.8–6.9) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-6')" title="מעבר אל הבא: 1.6 שורשים רציונליים (גאוס) והנגזרת הפורמלית (6.10–6.11)" type="button">
 <span>הבא: 1.6 שורשים רציונליים (גאוס) והנגזרת הפורמלית (6.10–6.11)</span>
@@ -8177,6 +8428,53 @@ padding: 0.5rem !important;
 </article>
 </div>
 
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 6.6</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    6.6 שורשים רציונליים והנגזרת של פולינום (6.10–6.11)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=DOUQ1DYwpks&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="DOUQ1DYwpks"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="6.6 שורשים רציונליים והנגזרת של פולינום (6.10–6.11) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="6.6 שורשים רציונליים והנגזרת של פולינום (6.10–6.11) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p2-1')" title="מעבר אל הבא: 2.1 הוכחות תת-שדות, $\mathbb{Q}(\sqrt{2})$ ובניית $\mathbb{C}$ (6.1–6.2)" type="button">
 <span>הבא: 2.1 הוכחות תת-שדות, $\mathbb{Q}(\sqrt{2})$ ובניית $\mathbb{C}$ (6.1–6.2)</span>
@@ -28977,6 +29275,7 @@ const _CH6_MODE_BADGE_MAP = {
 };
 
 function setStudyMode(mode, silent) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   const m = ['formal', 'eyelevel', 'theorems'].includes(mode) ? mode : 'formal';
   window.currentStudyMode = m;
   document.body.setAttribute('data-study-mode', m);
@@ -29051,6 +29350,7 @@ function handleSidebarNavScroll(el) {
 }
 
 function showTab(tabId) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   if (!tabId) return;
   const target = document.getElementById(tabId);
   if (!target) return;
@@ -29493,5 +29793,79 @@ document.addEventListener('keydown', (e) => {
     <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js'
         data-cf-beacon='{"token": "992d4a3d73ba4c19a67f30e955491f0e"}'></script>
     <!-- End Cloudflare Web Analytics -->
+
+
+<script id="yt-summary-video-script">
+/* YT-VIDEO-SUMMARY-JS */
+function pauseAllSummaryVideos() {
+    document.querySelectorAll('.yt-summary-iframe').forEach(frame => {
+        try {
+            if (frame.contentWindow) {
+                frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*');
+            }
+        } catch (e) {}
+    });
+}
+
+function initYouTubeSummaryPlayers() {
+    const isHttpOrigin = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+        && window.location.origin && window.location.origin !== 'null';
+
+    document.querySelectorAll('.yt-player-slot[data-yt-id]').forEach(slot => {
+        const videoId = slot.getAttribute('data-yt-id');
+        const listId = slot.getAttribute('data-yt-list') || '';
+        const title = slot.getAttribute('data-yt-title') || 'סרטון סיכום';
+        const watchUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId) + (listId ? '&list=' + encodeURIComponent(listId) : '');
+        const iframe = slot.querySelector('.yt-summary-iframe');
+
+        if (isHttpOrigin && iframe) {
+            const params = new URLSearchParams({
+                rel: '0',
+                enablejsapi: '1',
+                origin: window.location.origin
+            });
+            iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            if (!iframe.getAttribute('src')) {
+                iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?' + params.toString();
+            }
+        } else if (!isHttpOrigin && !slot.dataset.ytFallbackReady) {
+            slot.dataset.ytFallbackReady = '1';
+            slot.innerHTML = '';
+            const link = document.createElement('a');
+            link.href = watchUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.className = 'group absolute inset-0 block w-full h-full overflow-hidden';
+            link.title = title;
+
+            const img = document.createElement('img');
+            img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/maxresdefault.jpg';
+            img.alt = title;
+            img.className = 'w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-300';
+            img.onerror = function() {
+                if (!this.dataset.fb) {
+                    this.dataset.fb = '1';
+                    this.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
+                }
+            };
+
+            const overlay = document.createElement('div');
+            overlay.className = 'absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/10 flex flex-col items-center justify-center p-4';
+            overlay.innerHTML = '<div class="w-16 h-12 md:w-20 md:h-14 rounded-2xl bg-red-600/95 group-hover:bg-red-600 group-hover:scale-110 text-white flex items-center justify-center shadow-2xl transition-all duration-200"><svg viewBox="0 0 24 24" class="w-8 h-8 md:w-10 md:h-10" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg></div><div class="mt-3 px-3 py-1 rounded-full bg-black/75 backdrop-blur-xs text-white text-xs font-bold border border-white/20 text-center">צפייה ב-YouTube</div>';
+
+            link.appendChild(img);
+            link.appendChild(overlay);
+            slot.appendChild(link);
+        }
+    });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initYouTubeSummaryPlayers);
+} else {
+    initYouTubeSummaryPlayers();
+}
+</script>
+
 </body>
 </html>

@@ -6,6 +6,7 @@
 <meta content="יחידה 2 באלגברה לינארית 1 (20109): המרחב Fⁿ וצירופים לינאריים. וקטורים בעמודה ובשורה, כפל בסקלר וחיבור וקטורים, צירוף ליניארי, מרחב נפרש (Sp / Span), תלות ואי-תלות ליניארית, בדיקת תלות ליניארית באמצעות מערכת הומוגנית ודירוג, הצגה פרמטרית של ישרים ומישורים ב-ℝⁿ." name="ai-document-summary"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>אלגברה ליניארית 1 (20109) — יחידה 2 (פרק 2): המרחב הלינארי Fⁿ, הצגות פרמטריות, צירופים לינאריים, תלות לינארית ובסיסים</title>
 <meta content="אתר לימוד אינטראקטיבי מלא ומעמיק ליחידה 2 (פרק 2: המרחב $F^n$) באלגברה לינארית 1: כל המשפטים, הלמות וההגדרות 2.1–2.7.11 , כל ההוכחות המלאות וכל השאלות והדוגמאות עם מעבדות סימולציה מותאמות." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -477,6 +478,21 @@ svg[id^="svg-custom-"], svg[id^="svg-main-"], .eye-svg-wrapper svg, #sim-stage-s
   background-color: #ffffff !important;
   border-radius: 0.85rem;
 }
+
+/* YT-VIDEO-SUMMARY-CSS */
+.nav-btn.has-video-btn { padding-left: 4.15rem !important; }
+.video-btn-hint {
+    position: absolute; left: 2.15rem; top: 50%; transform: translateY(-50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.96); color: #dc2626;
+    border: 1px solid #fca5a5; display: flex; align-items: center; justify-content: center;
+    z-index: 20; transition: all 0.18s ease; text-decoration: none;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+.video-btn-hint:hover {
+    background: #dc2626; color: #ffffff; border-color: #b91c1c;
+    transform: translateY(-50%) scale(1.06);
+}
 </style></head><body class="h-screen flex overflow-hidden selection:bg-amber-200 selection:text-amber-950" data-study-mode="formal">
 <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;" version="1.1" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -606,7 +622,7 @@ svg[id^="svg-custom-"], svg[id^="svg-main-"], .eye-svg-wrapper svg, #sim-stage-s
 <div class="nav-group-header"><div class="nav-group-title" id="sidebar-group-title-1"><span>💡</span><span>חלק א': הבנה, לימוד ומשפטים (2.1–2.7.11)</span></div>
 <div class="nav-group-desc" id="sidebar-group-desc-1">
 כל 35 ההגדרות, הטענות, הלמות והמשפטים עם עזרים גרפיים מותאמים ומעבדה חיה.
-</div></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.1 2.2 המרחב Fn מבט אלגברי גיאומטרי כלל המקבילית טענת עזר 1 2 טענה 2.2.1 2.2.2 כפל בסקלר"><button class="nav-btn active-nav" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')"><span>🧭 1.1 המרחב $F^n$ ומבט גיאומטרי (2.1–2.2.2)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-1', '1.1 המרחב Fⁿ ומבט גיאומטרי (2.1–2.2.2)', event)">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.3 הצגות פרמטריות ישר מישור ראשית שתי נקודות שלוש נקודות לא קוויות 2.3.1 2.3.2 2.3.3 2.3.4 2.3.5 2.3.6 2.3.7"><button class="nav-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')"><span>📐 1.2 הצגות פרמטריות: ישרים ומישורים (2.3.1–2.3.7)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-2', '1.2 הצגות פרמטריות של ישרים ומישורים (2.3.1–2.3.7)', event)">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.3ד 2.4 מערכות משוואות גיאומטרי חיתוך ישרים מישורים המרחב הכללי Fn 2.3.8 2.3.9 2.3.10 2.3.11"><button class="nav-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')"><span>🌐 1.3 גיאומטריה של מערכות והמרחב $F^n$ (2.3.8–2.4)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-3', '1.3 מערכות משוואות גיאומטריות והמרחב Fⁿ ‏(2.3.8–2.4)‏', event)">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.5 צירופים לינאריים סימן סכימה מערכת הומוגנית מטריצת עמודות 2.5.1 2.5.2 2.5.3"><button class="nav-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')"><span>🔗 1.4 צירופים לינאריים ומשפט המפתח (2.5.1–2.5.3)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-4', '1.4 צירופים לינאריים ומשפט 2.5.3', event)">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.6 תלות לינארית אי תלות בתל תל תת קבוצה הבסיס הסטנדרטי 2.6.1 2.6.2 2.6.3 2.6.4 2.6.5 2.6.6 2.6.7"><button class="nav-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')"><span>⚖️ 1.5 תלות לינארית והבסיס הסטנדרטי (2.6.1–2.6.7)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-5', '1.5 תלות ואי-תלות לינארית (2.6.1–2.6.7)', event)">❓</button></div><div class="relative group/nav nav-item-row" data-keywords="חלק א 2.7 קבוצה פורשת למה 2.7.2 בסיס סדור יחידות ההצגה 2.7.1 2.7.3 2.7.4 2.7.5 2.7.6 2.7.7 2.7.8 2.7.9 2.7.10 2.7.11"><button class="nav-btn" id="btn-tab-p1-6" onclick="showTab('tab-p1-6')"><span>👑 1.6 פרישה, בסיסים ל-$F^n$ ומשפט 2.7.8 (2.7.1–2.7.11)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-6', '1.6 קבוצות פורשות ובסיסים במרחב Fⁿ — סעיף 2.7', event)">❓</button></div></div><!-- PART 2 IN SIDEBAR -->
+</div></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.1 2.2 המרחב Fn מבט אלגברי גיאומטרי כלל המקבילית טענת עזר 1 2 טענה 2.2.1 2.2.2 כפל בסקלר"><button class="nav-btn active-nav has-video-btn" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')"><span>🧭 1.1 המרחב $F^n$ ומבט גיאומטרי (2.1–2.2.2)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-1', '1.1 המרחב Fⁿ ומבט גיאומטרי (2.1–2.2.2)', event)">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=s90wQB54sCg&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (2.1)" aria-label="סרטון סיכום ב-YouTube (2.1)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.3 הצגות פרמטריות ישר מישור ראשית שתי נקודות שלוש נקודות לא קוויות 2.3.1 2.3.2 2.3.3 2.3.4 2.3.5 2.3.6 2.3.7"><button class="nav-btn has-video-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')"><span>📐 1.2 הצגות פרמטריות: ישרים ומישורים (2.3.1–2.3.7)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-2', '1.2 הצגות פרמטריות של ישרים ומישורים (2.3.1–2.3.7)', event)">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=sYctClO6bH8&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (2.2)" aria-label="סרטון סיכום ב-YouTube (2.2)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.3ד 2.4 מערכות משוואות גיאומטרי חיתוך ישרים מישורים המרחב הכללי Fn 2.3.8 2.3.9 2.3.10 2.3.11"><button class="nav-btn has-video-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')"><span>🌐 1.3 גיאומטריה של מערכות והמרחב $F^n$ (2.3.8–2.4)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-3', '1.3 מערכות משוואות גיאומטריות והמרחב Fⁿ ‏(2.3.8–2.4)‏', event)">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=1ZNUpfgB3q8&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (2.3)" aria-label="סרטון סיכום ב-YouTube (2.3)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.5 צירופים לינאריים סימן סכימה מערכת הומוגנית מטריצת עמודות 2.5.1 2.5.2 2.5.3"><button class="nav-btn has-video-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')"><span>🔗 1.4 צירופים לינאריים ומשפט המפתח (2.5.1–2.5.3)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-4', '1.4 צירופים לינאריים ומשפט 2.5.3', event)">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=ykLAJa5qMiU&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (2.4)" aria-label="סרטון סיכום ב-YouTube (2.4)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 2.6 תלות לינארית אי תלות בתל תל תת קבוצה הבסיס הסטנדרטי 2.6.1 2.6.2 2.6.3 2.6.4 2.6.5 2.6.6 2.6.7"><button class="nav-btn has-video-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')"><span>⚖️ 1.5 תלות לינארית והבסיס הסטנדרטי (2.6.1–2.6.7)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-5', '1.5 תלות ואי-תלות לינארית (2.6.1–2.6.7)', event)">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=9v0JjoOPr_s&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (2.5)" aria-label="סרטון סיכום ב-YouTube (2.5)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div><div class="relative group/nav nav-item-row" data-keywords="חלק א 2.7 קבוצה פורשת למה 2.7.2 בסיס סדור יחידות ההצגה 2.7.1 2.7.3 2.7.4 2.7.5 2.7.6 2.7.7 2.7.8 2.7.9 2.7.10 2.7.11"><button class="nav-btn has-video-btn" id="btn-tab-p1-6" onclick="showTab('tab-p1-6')"><span>👑 1.6 פרישה, בסיסים ל-$F^n$ ומשפט 2.7.8 (2.7.1–2.7.11)</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20" onclick="showQuestions('tab-p1-6', '1.6 קבוצות פורשות ובסיסים במרחב Fⁿ — סעיף 2.7', event)">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=LAd8vPFRQRc&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (2.6)" aria-label="סרטון סיכום ב-YouTube (2.6)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div></div><!-- PART 2 IN SIDEBAR -->
 <hr class="part-divider"/><div class="nav-group-box-p2">
 <div class="nav-group-header-part2"><div class="nav-group-title" id="sidebar-group-title-2"><span>🏛️</span><span>חלק ב': הפורמליזם המתמטי וההוכחות (2.1–2.7.11)</span></div>
 <div class="nav-group-desc" id="sidebar-group-desc-2">
@@ -993,6 +1009,53 @@ $$\mathbf{a} \oplus \mathbf{b} = [(3,0)\oplus(0,1)] \oplus [(1,0)\oplus(0,2)] = 
 </p></div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><span>🔗 להשלמת התרגום הדו-כיווני בין אלגברה לגיאומטריה, ננסח את המשמעות הגיאומטרית של הפעולה השנייה במרחב — כפל וקטור בסקלר ממשי:</span></div><article class="theorems-item-card searchable-card" id="thm-tab-p1-1-item-claim-2-2-2"><div class="theorems-item-header justify-between flex-wrap"><div class="flex items-center gap-2.5 min-w-0 flex-1"><span class="theorems-item-num">5</span><h3 class="theorems-item-title">טענה 2.2.2: המשמעות הגיאומטרית של כפל וקטור בסקלר $t\mathbf{a}$</h3></div><div class="flex items-center gap-1.5 shrink-0"><button class="px-2.5 py-1 rounded-xl bg-white/90 hover:bg-indigo-600 text-indigo-900 hover:text-white border border-indigo-300 text-[11px] font-extrabold transition cursor-pointer shadow-2xs" onclick="jumpToProof('proof-claim-2-2-2')" type="button">🏛️ להוכחה</button><button class="sim-circle-btn shrink-0" data-sim-badge="2.2.2" data-sim-id="sim-claim-2-2-2" onclick="openSimModal('sim-claim-2-2-2', 1)" title="פתיחת מעבדה אינטראקטיבית חיה" type="button"><svg class="w-9 h-9" data-bp="T" data-family="scalar-thales" data-idx="5" data-stroke="#0284c7" fill="none" id="svg-icon-btn-thm-5" viewbox="0 0 48 48"></svg></button></div></div><div class="theorems-prose space-y-2.5"><div class="theorems-statement-box"><strong>טענה 2.2.2:</strong> יהי $\mathbf{a}$ וקטור ב-$\mathbb{R}^2$, ויהי $t$ סקלר ממשי. הקשר הגיאומטרי בין הווקטורים $\mathbf{a}$ ו-$t\mathbf{a}$ הוא כדלהלן:<br/><strong>א.</strong> $t\mathbf{a}$ מונח על הישר שעליו מונח $\mathbf{a}$.<br/><strong>ב.</strong> אורכו של $t\mathbf{a}$ הוא פי $|t|$ מאורכו של $\mathbf{a}$.<br/><strong>ג.</strong> $t\mathbf{a}$ הוא בכיוון של $\mathbf{a}$ אם $t \gt 0$, ובכיוון ההפוך ל-$\mathbf{a}$ אם $t \lt 0$.
 </div><p class="theorems-brief-exp"><strong class="text-indigo-950">משמעות מתמטית בקצרה:</strong> כפל בסקלר $t$ מותח או מכווץ את הווקטור $\mathbf{a}$ פי $|t|$ לאורך הישר העובר דרך הראשית ו-$\mathbf{a}$, תוך שמירה על כיוונו עבור $t \gt 0$ והיפוך כיוונו עבור $t \lt 0$. תכונה זו נובעת ממשפט פיתגורס ומדמיון משולשים ישרי-זווית (משפט תאלס), והיא הבסיס להצגה הפרמטרית של ישרים בסעיף הבא.
 </p></div></article></div><!-- Bottom Sub-Chapter Cyan Navigation Buttons (הקודם / הבא) -->
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 2.1</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    2.1 המרחב $F^n$ ומבט גיאומטרי (2.1–2.2.2)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=s90wQB54sCg&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="s90wQB54sCg"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="2.1 המרחב F^n ומבט גיאומטרי (2.1–2.2.2) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="2.1 המרחב F^n ומבט גיאומטרי (2.1–2.2.2) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-2')" title="מעבר לתת-הפרק הבא: 1.2 הצגות פרמטריות: ישרים ומישורים (2.3.1–2.3.7)" type="button">
 <span>הבא: 1.2 הצגות פרמטריות: ישרים ומישורים (2.3.1–2.3.7)</span>
@@ -1441,6 +1504,53 @@ $$L = \mathbb{R}(1, 0, -1) + \mathbb{R}(0, 1, -1) + (0, 0, 1) = \{(s,\; t,\; 1-s
 </p></div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><span>🔗 מכיוון ששלוש נקודות שאינן על ישר אחד קובעות מישור יחיד, נוכל לבנות את שני וקטורי הכיוון של המישור מתוך הפרשי הנקודות:</span></div><article class="theorems-item-card searchable-card" id="thm-tab-p1-2-item-claim-2-3-7"><div class="theorems-item-header justify-between flex-wrap"><div class="flex items-center gap-2.5 min-w-0 flex-1"><span class="theorems-item-num">7</span><h3 class="theorems-item-title">טענה 2.3.7: הצגה פרמטרית של המישור הנקבע על-ידי שלוש נקודות לא-קוויות</h3></div><div class="flex items-center gap-1.5 shrink-0"><button class="px-2.5 py-1 rounded-xl bg-white/90 hover:bg-indigo-600 text-indigo-900 hover:text-white border border-indigo-300 text-[11px] font-extrabold transition cursor-pointer shadow-2xs" onclick="jumpToProof('proof-claim-2-3-7')" type="button">🏛️ להוכחה</button><button class="sim-circle-btn shrink-0" data-sim-badge="2.3.7" data-sim-id="sim-claim-2-3-7" onclick="openSimModal('sim-claim-2-3-7', 1)" title="פתיחת מעבדה אינטראקטיבית חיה" type="button"><svg class="w-9 h-9" data-bp="T" data-family="param-plane-3d" data-idx="12" data-stroke="#0284c7" fill="none" id="svg-icon-btn-thm-12" viewbox="0 0 48 48"></svg></button></div></div><div class="theorems-prose space-y-2.5"><div class="theorems-statement-box"><strong>טענה 2.3.7 (הצגה פרמטרית של המישור הנקבע על-ידי שלוש נקודות לא-קוויות):</strong><br/>תהיינה $\mathbf{a}, \mathbf{b}, \mathbf{c} \in \mathbb{R}^3$ נקודות לא-קוויות (שאינן מונחות על ישר אחד). המישור $L$, הנקבע על-ידי שלוש הנקודות האלה, הוא: $$L = \mathbb{R}(\mathbf{a} - \mathbf{c}) + \mathbb{R}(\mathbf{b} - \mathbf{c}) + \mathbf{c}$$
 </div><p class="theorems-brief-exp"><strong class="text-indigo-950">משמעות מתמטית בקצרה:</strong> בחירת $\mathbf{c}$ כנקודת עוגן ומתיחת שני וקטורי ההפרש $\mathbf{a}-\mathbf{c}$ ו-$\mathbf{b}-\mathbf{c}$ מספקת שני וקטורי כיוון המקבילים למישור. העובדה שהנקודות $\mathbf{a}, \mathbf{b}, \mathbf{c}$ אינן על ישר אחד מבטיחה שווקטורי ההפרש $\mathbf{a}-\mathbf{c}$ ו-$\mathbf{b}-\mathbf{c}$ אינם מונחים על ישר אחד העובר דרך הראשית.
 </p></div></article></div><!-- Bottom Sub-Chapter Cyan Navigation Buttons (הקודם / הבא) -->
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 2.2</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    2.2 הצגות פרמטריות: ישרים ומישורים (2.3.1–2.3.7)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=sYctClO6bH8&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="sYctClO6bH8"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="2.2 הצגות פרמטריות: ישרים ומישורים (2.3.1–2.3.7) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="2.2 הצגות פרמטריות: ישרים ומישורים (2.3.1–2.3.7) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-3')" title="מעבר לתת-הפרק הבא: 1.3 גיאומטריה של מערכות והמרחב Fⁿ (2.3.8–2.4)" type="button">
 <span>הבא: 1.3 גיאומטריה של מערכות והמרחב Fⁿ (2.3.8–2.4)</span>
@@ -1778,6 +1888,53 @@ $$(x,y,z) = (2s-3t+4,\; s,\; t) = s(2, 1, 0) + t(-3, 0, 1) + (4, 0, 0)$$
 </p></div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><span>🔗 מכיוון שההצגות הפרמטריות של ישר ומישור נשענות אך ורק על פעולות החיבור והכפל בסקלר, נכליל אותן מ-$\mathbb{R}^2$ ו-$\mathbb{R}^3$ לכל מרחב $F^n$ מעל שדה כלשהו $F$:</span></div><article class="theorems-item-card searchable-card" id="thm-tab-p1-3-item-sec-2-4-fn"><div class="theorems-item-header justify-between flex-wrap"><div class="flex items-center gap-2.5 min-w-0 flex-1"><span class="theorems-item-num">5</span><h3 class="theorems-item-title">סעיף 2.4: הגדרת ישרים ומישורים במרחב הכללי $F^n$ מעל שדה כלשהו $F$</h3></div><div class="flex items-center gap-1.5 shrink-0"><button class="px-2.5 py-1 rounded-xl bg-white/90 hover:bg-indigo-600 text-indigo-900 hover:text-white border border-indigo-300 text-[11px] font-extrabold transition cursor-pointer shadow-2xs" onclick="jumpToProof('proof-sec-2-4-fn')" type="button">🏛️ להוכחה</button><button class="sim-circle-btn shrink-0" data-sim-badge="2.4" data-sim-id="sim-sec-2-4-fn" onclick="openSimModal('sim-sec-2-4-fn', 1)" title="פתיחת מעבדה אינטראקטיבית חיה" type="button"><svg class="w-9 h-9" data-bp="T" data-family="finite-field-z2" data-idx="17" data-stroke="#0284c7" fill="none" id="svg-icon-btn-thm-17" viewbox="0 0 48 48"></svg></button></div></div><div class="theorems-prose space-y-2.5"><div class="theorems-statement-box"><strong>הגדרות ישר ומישור במרחב $F^n$ (סעיף 2.4):</strong><br/>יהי $F$ שדה כלשהו ויהי $n$ מספר טבעי. איברי $F^n$ נקראים <strong>נקודות</strong> או <strong>ווקטורים</strong>, ו-$\mathbf{0}=(0,\dots,0)$ נקרא <strong>הראשית</strong>.<br/>• <strong>ישר העובר דרך הראשית:</strong> האוסף $F\mathbf{a} = \{t\mathbf{a} \mid t \in F\}$ עבור $\mathbf{a} \in F^n$, $\mathbf{a} \neq \mathbf{0}$.<br/>• <strong>ישר כללי ב-$F^n$:</strong> האוסף $F\mathbf{a} + \mathbf{b} = \{t\mathbf{a} + \mathbf{b} \mid t \in F\}$ עבור $\mathbf{a} \neq \mathbf{0}$ ו-$\mathbf{b} \in F^n$.<br/>• <strong>ישר העובר דרך שתי נקודות שונות $\mathbf{c} \neq \mathbf{d}$ ב-$F^n$:</strong> האוסף $F(\mathbf{c} - \mathbf{d}) + \mathbf{d}$.<br/>• <strong>מישור העובר דרך הראשית ב-$F^n$:</strong> האוסף $F\mathbf{a}_1 + F\mathbf{a}_2 = \{s\mathbf{a}_1 + t\mathbf{a}_2 \mid s, t \in F\}$, כאשר $\mathbf{a}_1, \mathbf{a}_2 \in F^n$ אינם מונחים על ישר אחד שעובר דרך הראשית.<br/>• <strong>מישור כללי ב-$F^n$:</strong> האוסף $F\mathbf{a}_1 + F\mathbf{a}_2 + \mathbf{b}$, כאשר $\mathbf{a}_1, \mathbf{a}_2$ אינם על ישר אחד מהראשית ו-$\mathbf{b} \in F^n$.
 </div><p class="theorems-brief-exp"><strong class="text-indigo-950">משמעות מתמטית בקצרה:</strong> הכללה זו מאפשרת להפעיל שפה ואינטואיציה גיאומטרית במרחבים מממד $n$ גבוה ואף מעל שדות סופיים כגון $\mathbb{Z}_p$. מעל שדה סופי $F$ בן $q$ איברים, כל ישר $F\mathbf{a}+\mathbf{b}$ מכיל בדיוק $q$ נקודות, וכל מישור $F\mathbf{a}_1+F\mathbf{a}_2+\mathbf{b}$ מכיל בדיוק $q^2$ נקודות.
 </p></div></article></div><!-- Bottom Sub-Chapter Cyan Navigation Buttons (הקודם / הבא) -->
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 2.3</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    2.3 גיאומטריה של מערכות והמרחב $F^n$ (2.3.8–2.4)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=1ZNUpfgB3q8&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="1ZNUpfgB3q8"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="2.3 גיאומטריה של מערכות והמרחב F^n (2.3.8–2.4) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="2.3 גיאומטריה של מערכות והמרחב F^n (2.3.8–2.4) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-4')" title="מעבר לתת-הפרק הבא: 1.4 צירופים לינאריים ומשפט המפתח (2.5.1–2.5.3)" type="button">
 <span>הבא: 1.4 צירופים לינאריים ומשפט המפתח (2.5.1–2.5.3)</span>
@@ -2006,6 +2163,53 @@ $$\left[\begin{array}{cc|c} 1 &amp; 2 &amp; 5 \\ 2 &amp; 1 &amp; 7 \\ 1 &amp; 0 
 </p></div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><span>🔗 כדי להפוך את בדיקת קיומו של צירוף לינארי לאלגוריתם חישובי מדויק, ננסח כעת את המשפט המתרגם שוויון צירוף לינארי למערכת משוואות שמטריצת המקדמים שלה בנויה מהווקטורים כעמודות:</span></div><article class="theorems-item-card searchable-card" id="thm-tab-p1-4-item-thm-2-5-3"><div class="theorems-item-header justify-between flex-wrap"><div class="flex items-center gap-2.5 min-w-0 flex-1"><span class="theorems-item-num">3</span><h3 class="theorems-item-title">משפט 2.5.3: תרגום צירוף לינארי למערכת משוואות לינארית בעמודות $[\mathbf{a}_1 \cdots \mathbf{a}_k \mid \mathbf{b}]$</h3></div><div class="flex items-center gap-1.5 shrink-0"><button class="px-2.5 py-1 rounded-xl bg-white/90 hover:bg-indigo-600 text-indigo-900 hover:text-white border border-indigo-300 text-[11px] font-extrabold transition cursor-pointer shadow-2xs" onclick="jumpToProof('proof-thm-2-5-3')" type="button">🏛️ להוכחה</button><button class="sim-circle-btn shrink-0" data-sim-badge="2.5.3" data-sim-id="sim-thm-2-5-3" onclick="openSimModal('sim-thm-2-5-3', 1)" title="פתיחת מעבדה אינטראקטיבית חיה" type="button"><svg class="w-9 h-9" data-bp="T" data-family="lin-comb-matrix" data-idx="20" data-stroke="#0284c7" fill="none" id="svg-icon-btn-thm-20" viewbox="0 0 48 48"></svg></button></div></div><div class="theorems-prose space-y-2.5"><div class="theorems-statement-box"><strong>משפט 2.5.3:</strong><br/>יהיו $F$ שדה ו-$n$ מספר טבעי, ויהיו $\mathbf{a}_1, \dots, \mathbf{a}_k \in F^n$ ו-$\mathbf{b} \in F^n$. נתבונן במטריצה המורחבת $$(*) \qquad [\mathbf{a}_1 \;\; \mathbf{a}_2 \;\; \cdots \;\; \mathbf{a}_k \mid \mathbf{b}]$$שעמודותיה הן הווקטורים $\mathbf{a}_1, \dots, \mathbf{a}_k, \mathbf{b}$. אזי מתקיים השוויון $s_1\mathbf{a}_1 + \dots + s_k\mathbf{a}_k = \mathbf{b}$ <strong>אם ורק אם</strong> $(s_1, \dots, s_k)$ הוא פתרון של המערכת הלינארית המאופיינת על-ידי המטריצה $(*)$.<br/><strong>בפרט:</strong> $\mathbf{b}$ הוא צירוף לינארי של $\mathbf{a}_1, \dots, \mathbf{a}_k$ אם ורק אם המערכת $(*)$ היא עקבית (בעלת פתרון).
 </div><p class="theorems-brief-exp"><strong class="text-indigo-950">משמעות מתמטית בקצרה:</strong> משפט 2.5.3 הוא הגשר האלגוריתמי המרכזי של הפרק: השוואת הרכיב ה-$i$ במשוואה הווקטורית $\sum s_j\mathbf{a}_j = \mathbf{b}$ נותנת בדיוק את השורה ה-$i$ במטריצת העמודות. לכן כל שאלה על צירוף לינארי, תלות לינארית, פרישה או בסיס מתורגמת לדירוג מטריצת עמודות.
 </p></div></article></div><!-- Bottom Sub-Chapter Cyan Navigation Buttons (הקודם / הבא) -->
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 2.4</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    2.4 צירופים לינאריים ומשפט המפתח (2.5.1–2.5.3)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=ykLAJa5qMiU&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="ykLAJa5qMiU"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="2.4 צירופים לינאריים ומשפט המפתח (2.5.1–2.5.3) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="2.4 צירופים לינאריים ומשפט המפתח (2.5.1–2.5.3) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-5')" title="מעבר לתת-הפרק הבא: 1.5 תלות לינארית והבסיס הסטנדרטי (2.6.1–2.6.7)" type="button">
 <span>הבא: 1.5 תלות לינארית והבסיס הסטנדרטי (2.6.1–2.6.7)</span>
@@ -2468,6 +2672,53 @@ $$(b_1, 0, \dots, 0) + (0, b_2, \dots, 0) + \dots + (0, 0, \dots, b_n) = (b_1, b
 </p></div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><span>🔗 מסקנה 2.6.7 קבעה שקבוצה בלתי תלויה ב-$F^n$ מכילה לכל היותר $n$ וקטורים; כעת נראה כי החסם $n$ אכן מושג על-ידי סדרת וקטורי היחידה הקנוניים:</span></div><article class="theorems-item-card searchable-card" id="thm-tab-p1-5-item-std-basis-2-6"><div class="theorems-item-header justify-between flex-wrap"><div class="flex items-center gap-2.5 min-w-0 flex-1"><span class="theorems-item-num">7</span><h3 class="theorems-item-title">הבסיס הסטנדרטי $\mathbf{e}_1, \mathbf{e}_2, \dots, \mathbf{e}_n$ של המרחב $F^n$</h3></div><div class="flex items-center gap-1.5 shrink-0"><button class="px-2.5 py-1 rounded-xl bg-white/90 hover:bg-indigo-600 text-indigo-900 hover:text-white border border-indigo-300 text-[11px] font-extrabold transition cursor-pointer shadow-2xs" onclick="jumpToProof('proof-std-basis-2-6')" type="button">🏛️ להוכחה</button><button class="sim-circle-btn shrink-0" data-sim-badge="2.6" data-sim-id="sim-std-basis-2-6" onclick="openSimModal('sim-std-basis-2-6', 1)" title="פתיחת מעבדה אינטראקטיבית חיה" type="button"><svg class="w-9 h-9" data-bp="T" data-family="std-basis-axes" data-idx="27" data-stroke="#0284c7" fill="none" id="svg-icon-btn-thm-27" viewbox="0 0 48 48"></svg></button></div></div><div class="theorems-prose space-y-2.5"><div class="theorems-statement-box"><strong>הבסיס הסטנדרטי של $F^n$ (סעיף 2.6):</strong><br/>במרחב $F^n$ מוגדרים $n$ וקטורי היחידה: $$\mathbf{e}_1 = (1, 0, 0, \dots, 0),\quad \mathbf{e}_2 = (0, 1, 0, \dots, 0),\quad \dots,\quad \mathbf{e}_n = (0, 0, 0, \dots, 1)$$(כאשר ב-$\mathbf{e}_i$ הרכיב ה-$i$ הוא $1$ וכל שאר הרכיבים הם $0$). הסדרה $\mathbf{e}_1, \dots, \mathbf{e}_n$ היא בלתי תלויה לינארית, וכל וקטור $\mathbf{b} = (b_1, \dots, b_n) \in F^n$ ניתן להצגה כצירוף לינארי שלהם: $$\mathbf{b} = \sum_{i=1}^n b_i\mathbf{e}_i$$לסדרה $\mathbf{e}_1, \dots, \mathbf{e}_n$ קוראים <strong>הבסיס הסטנדרטי</strong> של $F^n$.
 </div><p class="theorems-brief-exp"><strong class="text-indigo-950">משמעות מתמטית בקצרה:</strong> מטריצת העמודות של $\mathbf{e}_1, \dots, \mathbf{e}_n$ היא מטריצת היחידה $I_n$, ולכן הם בלתי תלויים לינארית ופורשים את $F^n$ באופן מיידי. בבסיס הסטנדרטי, מקדמי הצירוף של כל וקטור $\mathbf{b} = (b_1, \dots, b_n)$ שווים בדיוק לרכיבי הווקטור עצמו.
 </p></div></article></div><!-- Bottom Sub-Chapter Cyan Navigation Buttons (הקודם / הבא) -->
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 2.5</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    2.5 תלות לינארית והבסיס הסטנדרטי (2.6.1–2.6.7)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=9v0JjoOPr_s&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="9v0JjoOPr_s"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="2.5 תלות לינארית והבסיס הסטנדרטי (2.6.1–2.6.7) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="2.5 תלות לינארית והבסיס הסטנדרטי (2.6.1–2.6.7) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p1-6')" title="מעבר לתת-הפרק הבא: 1.6 פרישה, בסיסים ל-Fⁿ ומשפט 2.7.8 (2.7.1–2.7.11)" type="button">
 <span>הבא: 1.6 פרישה, בסיסים ל-Fⁿ ומשפט 2.7.8 (2.7.1–2.7.11)</span>
@@ -2970,6 +3221,53 @@ $$\begin{cases} a_{11}x_1 + \dots + a_{1n}x_n = b_1 \\ \quad \vdots \\ a_{n1}x_1
 </p></div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><span>🔗 לסיום הפרק, ננסח מתוך משפט 2.7.8 והגדרת הבסיס 2.7.6 את הקריטריון המקוצר לבדיקת בסיס ב-$F^n$, החוסך מחצית מהעבודה בכל הוכחה או תרגיל:</span></div><article class="theorems-item-card searchable-card" id="thm-tab-p1-6-item-thm-2-7-11"><div class="theorems-item-header justify-between flex-wrap"><div class="flex items-center gap-2.5 min-w-0 flex-1"><span class="theorems-item-num">8</span><h3 class="theorems-item-title">משפט 2.7.11: הקריטריון המקוצר לבסיס — עבור $n$ וקטורים שונים ב-$F^n$ מספיק לבדוק תנאי אחד</h3></div><div class="flex items-center gap-1.5 shrink-0"><button class="px-2.5 py-1 rounded-xl bg-white/90 hover:bg-indigo-600 text-indigo-900 hover:text-white border border-indigo-300 text-[11px] font-extrabold transition cursor-pointer shadow-2xs" onclick="jumpToProof('proof-thm-2-7-11')" type="button">🏛️ להוכחה</button><button class="sim-circle-btn shrink-0" data-sim-badge="2.7.11" data-sim-id="sim-thm-2-7-11" onclick="openSimModal('sim-thm-2-7-11', 1)" title="פתיחת מעבדה אינטראקטיבית חיה" type="button"><svg class="w-9 h-9" data-bp="T" data-family="basis-coords" data-idx="35" data-stroke="#0284c7" fill="none" id="svg-icon-btn-thm-35" viewbox="0 0 48 48"></svg></button></div></div><div class="theorems-prose space-y-2.5"><div class="theorems-statement-box"><strong>משפט 2.7.11:</strong><br/>קבוצה בת $n$ וקטורים שונים ב-$F^n$ היא בסיס ל-$F^n$ <strong>אם ורק אם</strong> מתקיים <strong>אחד</strong> התנאים הבאים:<br/><strong>א.</strong> הקבוצה בלתי תלויה לינארית.<br/><strong>ב.</strong> הקבוצה פורשת את $F^n$.
 </div><p class="theorems-brief-exp"><strong class="text-indigo-950">משמעות מתמטית בקצרה:</strong> ברגע שספרנו כי בקבוצה $B \subseteq F^n$ יש בדיוק $n$ וקטורים שונים, משפט 2.7.8 מבטיח שאי-תלות לינארית ופרישה גוררות זו את זו. לכן אין צורך להוכיח את שתי התכונות בנפרד — די להוכיח שהקבוצה בת"ל (או לחלופין שהיא פורשת את $F^n$) כדי להסיק שהיא בסיס ל-$F^n$.
 </p></div></article></div><!-- Bottom Sub-Chapter Cyan Navigation Buttons (הקודם / הבא) -->
+
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 2.6</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    2.6 פרישה, בסיסים ל-$F^n$ ומשפט 2.7.8 (2.7.1–2.7.11)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=LAd8vPFRQRc&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="LAd8vPFRQRc"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="2.6 פרישה, בסיסים ל-F^n ומשפט 2.7.8 (2.7.1–2.7.11) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="2.6 פרישה, בסיסים ל-F^n ומשפט 2.7.8 (2.7.1–2.7.11) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
 <div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar justify-end">
 <button class="subchapter-sky-btn" onclick="showTab('tab-p2-1')" title="מעבר לתת-הפרק הבא: 2.1 הוכחות Fⁿ, כלל המקבילית וכפל בסקלר" type="button">
 <span>הבא: 2.1 הוכחות Fⁿ, כלל המקבילית וכפל בסקלר</span>
@@ -8883,6 +9181,7 @@ function filterLexicon() {
 // TAB NAVIGATION, SIDEBAR & 3-MODE STUDY CONTROLLER
 // =========================================================================
 function showTab(tabId) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   const targetSec = document.getElementById(tabId);
   if (!targetSec) return;
   document.querySelectorAll('.tab-content').forEach(sec => {
@@ -8975,6 +9274,7 @@ const _MODE_BADGE_MAP = {
 };
 
 window.setStudyMode = function(mode, silent) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   const m = ['formal', 'eyelevel', 'theorems'].includes(mode) ? mode : 'formal';
   window.currentStudyMode = m;
   document.body.setAttribute('data-study-mode', m);
@@ -9067,5 +9367,79 @@ document.addEventListener('keydown', (ev) => {
     <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js'
         data-cf-beacon='{"token": "992d4a3d73ba4c19a67f30e955491f0e"}'></script>
     <!-- End Cloudflare Web Analytics -->
+
+
+<script id="yt-summary-video-script">
+/* YT-VIDEO-SUMMARY-JS */
+function pauseAllSummaryVideos() {
+    document.querySelectorAll('.yt-summary-iframe').forEach(frame => {
+        try {
+            if (frame.contentWindow) {
+                frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*');
+            }
+        } catch (e) {}
+    });
+}
+
+function initYouTubeSummaryPlayers() {
+    const isHttpOrigin = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+        && window.location.origin && window.location.origin !== 'null';
+
+    document.querySelectorAll('.yt-player-slot[data-yt-id]').forEach(slot => {
+        const videoId = slot.getAttribute('data-yt-id');
+        const listId = slot.getAttribute('data-yt-list') || '';
+        const title = slot.getAttribute('data-yt-title') || 'סרטון סיכום';
+        const watchUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId) + (listId ? '&list=' + encodeURIComponent(listId) : '');
+        const iframe = slot.querySelector('.yt-summary-iframe');
+
+        if (isHttpOrigin && iframe) {
+            const params = new URLSearchParams({
+                rel: '0',
+                enablejsapi: '1',
+                origin: window.location.origin
+            });
+            iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            if (!iframe.getAttribute('src')) {
+                iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?' + params.toString();
+            }
+        } else if (!isHttpOrigin && !slot.dataset.ytFallbackReady) {
+            slot.dataset.ytFallbackReady = '1';
+            slot.innerHTML = '';
+            const link = document.createElement('a');
+            link.href = watchUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.className = 'group absolute inset-0 block w-full h-full overflow-hidden';
+            link.title = title;
+
+            const img = document.createElement('img');
+            img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/maxresdefault.jpg';
+            img.alt = title;
+            img.className = 'w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-300';
+            img.onerror = function() {
+                if (!this.dataset.fb) {
+                    this.dataset.fb = '1';
+                    this.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
+                }
+            };
+
+            const overlay = document.createElement('div');
+            overlay.className = 'absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/10 flex flex-col items-center justify-center p-4';
+            overlay.innerHTML = '<div class="w-16 h-12 md:w-20 md:h-14 rounded-2xl bg-red-600/95 group-hover:bg-red-600 group-hover:scale-110 text-white flex items-center justify-center shadow-2xl transition-all duration-200"><svg viewBox="0 0 24 24" class="w-8 h-8 md:w-10 md:h-10" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg></div><div class="mt-3 px-3 py-1 rounded-full bg-black/75 backdrop-blur-xs text-white text-xs font-bold border border-white/20 text-center">צפייה ב-YouTube</div>';
+
+            link.appendChild(img);
+            link.appendChild(overlay);
+            slot.appendChild(link);
+        }
+    });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initYouTubeSummaryPlayers);
+} else {
+    initYouTubeSummaryPlayers();
+}
+</script>
+
 </body>
 </html>

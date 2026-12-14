@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 
-<html dir="rtl" lang="he"><head><meta content="יחידה 12 באלגברה לינארית 1 (20109): מרחבי מכפלה פנימית. אקסיומות המכפלה הפנימית (חיוביות, ליניאריות, הרמיטיות/סימטריה), נורמה ומרחק, אי-שוויון קושי-שוורץ ואי-שוויון המשולש, וקטורים אורתוגונליים ומשפט פיתגורס, המשלים האורתוגונלי U^⊥, היטל אורתוגונלי על תת-מרחב, ותהליך גרם-שמידט לבניית בסיס אורתונורמלי." name="ai-document-summary"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>אלגברה ליניארית 1 (20109) — פרק 12: המכפלה הסקלרית, אורתוגונליות ותהליך גרם-שמידט</title><meta content="יחידה 12 באלגברה ליניארית 1 (20109) של האוניברסיטה הפתוחה: המכפלה הסקלרית, הנורמה, הזווית, אי-שוויון קושי-שוורץ ואי-שוויון המשולש, אורתוגונליות, משפט פיתגורס והמשלים האורתוגונלי, הפירוק האורתוגונלי וההיטל, בסיסים אורתוגונליים ואורתונורמליים ותהליך גרם-שמידט." name="description"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script>
+<html dir="rtl" lang="he"><head><meta content="יחידה 12 באלגברה לינארית 1 (20109): מרחבי מכפלה פנימית. אקסיומות המכפלה הפנימית (חיוביות, ליניאריות, הרמיטיות/סימטריה), נורמה ומרחק, אי-שוויון קושי-שוורץ ואי-שוויון המשולש, וקטורים אורתוגונליים ומשפט פיתגורס, המשלים האורתוגונלי U^⊥, היטל אורתוגונלי על תת-מרחב, ותהליך גרם-שמידט לבניית בסיס אורתונורמלי." name="ai-document-summary"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="referrer" content="strict-origin-when-cross-origin"><title>אלגברה ליניארית 1 (20109) — פרק 12: המכפלה הסקלרית, אורתוגונליות ותהליך גרם-שמידט</title><meta content="יחידה 12 באלגברה ליניארית 1 (20109) של האוניברסיטה הפתוחה: המכפלה הסקלרית, הנורמה, הזווית, אי-שוויון קושי-שוורץ ואי-שוויון המשולש, אורתוגונליות, משפט פיתגורס והמשלים האורתוגונלי, הפירוק האורתוגונלי וההיטל, בסיסים אורתוגונליים ואורתונורמליים ותהליך גרם-שמידט." name="description"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script>
 tailwind.config = {
 theme: {
 extend: {
@@ -489,6 +490,21 @@ svg.bespoke-svg-aid, svg[id^="svg-main-"], #sim-stage-svg{max-width:100%;height:
   gap: 0.75rem !important;
   flex-wrap: wrap !important;
 }
+
+/* YT-VIDEO-SUMMARY-CSS */
+.nav-btn.has-video-btn { padding-left: 4.15rem !important; }
+.video-btn-hint {
+    position: absolute; left: 2.15rem; top: 50%; transform: translateY(-50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.96); color: #dc2626;
+    border: 1px solid #fca5a5; display: flex; align-items: center; justify-content: center;
+    z-index: 20; transition: all 0.18s ease; text-decoration: none;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+.video-btn-hint:hover {
+    background: #dc2626; color: #ffffff; border-color: #b91c1c;
+    transform: translateY(-50%) scale(1.06);
+}
 </style><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23a66d12'%3E%3Cpath d='M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v6h6V5H5zm8 0v6h6V5h-6zm6 8h-6v6h6v-6zm-8 6v-6H5v6h6z'/%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/><style id="chapter-palette-style">
 /* ==========================================================================
  HARMONIOUS SOFT PASTEL PALETTE — UNIT 12 (Aligned with Unit 9 & 10 Standard)
@@ -932,7 +948,7 @@ svg.bespoke-svg-aid, svg[id^="svg-main-"], #sim-stage-svg{max-width:100%;height:
  ניסוח פורמלי מלא של כל ההגדרות, המשפטים, ההוכחות והתרגילים בשילוב 102 מעבדות סימולציה.
 </p></div><!-- Scrollable Index of Chapter Sections --><div class="relative z-10 flex-1 overflow-y-auto silver-scroll p-2.5 space-y-1.5" id="sidebar-nav-container"><!-- PART 1 IN SIDEBAR --><div class="nav-group-box-p1"><div class="nav-group-header"><div class="nav-group-title" id="sidebar-group-title-1"><span>💡</span><span>חלק א': משפטים, הגדרות ולמות <span class="bidi-ltr" dir="ltr">(12.1–12.5)</span></span></div><div class="nav-group-desc" id="sidebar-group-desc-1">
  הגדרות, טענות, למות, מסקנות ומשפטים בפרק 12 עם הסבר, פירוק וסימולציות.
-</div></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.1 מבוא המכפלה הסקלרית הנורמה הזווית אי שוויון קושי שוורץ אי שוויון המשולש 12.1.1 12.1.2 12.1.3 12.1.4"><button class="nav-btn active-nav" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')" type="button"><span>📐 1.1 המכפלה הסקלרית, נורמה, זווית וקושי-שוורץ <span class="bidi-ltr" dir="ltr">(12.1)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-1', '12.1 מבוא: המכפלה הסקלרית, הנורמה, הזווית, אי-שוויון קושי-שוורץ ואי-שוויון המשולש', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.2 אורתוגונליות וקטורים אורתוגונליים משפט פיתגורס ניצבות לתת מרחב המשלים האורתוגונלי 12.2.1 12.2.2 12.2.3 12.2.4"><button class="nav-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')" type="button"><span>⊥ 1.2 אורתוגונליות, משפט פיתגורס והמשלים הניצב $U^\perp$ <span class="bidi-ltr" dir="ltr">(12.2)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-2', '12.2 אורתוגונליות: וקטורים אורתוגונליים, משפט פיתגורס, ניצבות לתת-מרחב והמשלים האורתוגונלי', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.3 מערכות משוואות לינאריות משפט הפירוק האורתוגונלי ההיטל האורתוגונלי מערכת גראם 12.3.1 12.3.2"><button class="nav-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')" type="button"><span>⚖️ 1.3 מערכות משוואות, הפירוק האורתוגונלי וההיטל <span class="bidi-ltr" dir="ltr">(12.3)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-3', '12.3 בחזרה למערכות משוואות לינאריות: משפט הפירוק האורתוגונלי וההיטל האורתוגונלי', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.4 בסיסים אורתוגונליים אורתונורמליים מקדמי פורייה זהות פרסוול נוסחת ההיטל קרונקר 12.4.1 12.4.2 12.4.3 12.4.4 12.4.5 12.4.6"><button class="nav-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')" type="button"><span>🌟 1.4 בסיסים אורתוגונליים ואורתונורמליים ונוסחת ההיטל <span class="bidi-ltr" dir="ltr">(12.4)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-4', '12.4 בסיסים אורתוגונליים ובסיסים אורתונורמליים: מקדמי פורייה, זהות פרסוול ונוסחת ההיטל', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.5 תהליך גרם שמידט בניית בסיס אורתוגונלי אורתונורמלי למת הצעד 12.5.1 12.5.2"><button class="nav-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')" type="button"><span>⚙️ 1.5 תהליך גרם-שמידט ובניית בסיס אורתוגונלי <span class="bidi-ltr" dir="ltr">(12.5)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-5', '12.5 תהליך גרם-שמידט: בניית בסיס אורתוגונלי ואורתונורמלי לכל תת-מרחב', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div></div><!-- PART 2 IN SIDEBAR --><hr class="part-divider"/><div class="nav-group-box-p2"><div class="nav-group-header-part2"><div class="nav-group-title" id="sidebar-group-title-2"><span>🏛️</span><span>חלק ב': העריכה המתמטית וההוכחות <span class="bidi-ltr" dir="ltr">(12.1–12.5)</span></span></div><div class="nav-group-desc" id="sidebar-group-desc-2">
+</div></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.1 מבוא המכפלה הסקלרית הנורמה הזווית אי שוויון קושי שוורץ אי שוויון המשולש 12.1.1 12.1.2 12.1.3 12.1.4"><button class="nav-btn active-nav has-video-btn" id="btn-tab-p1-1" onclick="showTab('tab-p1-1')" type="button"><span>📐 1.1 המכפלה הסקלרית, נורמה, זווית וקושי-שוורץ <span class="bidi-ltr" dir="ltr">(12.1)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-1', '12.1 מבוא: המכפלה הסקלרית, הנורמה, הזווית, אי-שוויון קושי-שוורץ ואי-שוויון המשולש', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=BKHeYRE59o0&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (12.1)" aria-label="סרטון סיכום ב-YouTube (12.1)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.2 אורתוגונליות וקטורים אורתוגונליים משפט פיתגורס ניצבות לתת מרחב המשלים האורתוגונלי 12.2.1 12.2.2 12.2.3 12.2.4"><button class="nav-btn has-video-btn" id="btn-tab-p1-2" onclick="showTab('tab-p1-2')" type="button"><span>⊥ 1.2 אורתוגונליות, משפט פיתגורס והמשלים הניצב $U^\perp$ <span class="bidi-ltr" dir="ltr">(12.2)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-2', '12.2 אורתוגונליות: וקטורים אורתוגונליים, משפט פיתגורס, ניצבות לתת-מרחב והמשלים האורתוגונלי', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=nvUpw2Wdn4Y&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (12.2)" aria-label="סרטון סיכום ב-YouTube (12.2)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.3 מערכות משוואות לינאריות משפט הפירוק האורתוגונלי ההיטל האורתוגונלי מערכת גראם 12.3.1 12.3.2"><button class="nav-btn has-video-btn" id="btn-tab-p1-3" onclick="showTab('tab-p1-3')" type="button"><span>⚖️ 1.3 מערכות משוואות, הפירוק האורתוגונלי וההיטל <span class="bidi-ltr" dir="ltr">(12.3)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-3', '12.3 בחזרה למערכות משוואות לינאריות: משפט הפירוק האורתוגונלי וההיטל האורתוגונלי', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=MOaeA9-FX9A&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (12.3)" aria-label="סרטון סיכום ב-YouTube (12.3)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.4 בסיסים אורתוגונליים אורתונורמליים מקדמי פורייה זהות פרסוול נוסחת ההיטל קרונקר 12.4.1 12.4.2 12.4.3 12.4.4 12.4.5 12.4.6"><button class="nav-btn has-video-btn" id="btn-tab-p1-4" onclick="showTab('tab-p1-4')" type="button"><span>🌟 1.4 בסיסים אורתוגונליים ואורתונורמליים ונוסחת ההיטל <span class="bidi-ltr" dir="ltr">(12.4)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-4', '12.4 בסיסים אורתוגונליים ובסיסים אורתונורמליים: מקדמי פורייה, זהות פרסוול ונוסחת ההיטל', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=E5tnzcX7zCc&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (12.4)" aria-label="סרטון סיכום ב-YouTube (12.4)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק א 12.5 תהליך גרם שמידט בניית בסיס אורתוגונלי אורתונורמלי למת הצעד 12.5.1 12.5.2"><button class="nav-btn has-video-btn" id="btn-tab-p1-5" onclick="showTab('tab-p1-5')" type="button"><span>⚙️ 1.5 תהליך גרם-שמידט ובניית בסיס אורתוגונלי <span class="bidi-ltr" dir="ltr">(12.5)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p1-5', '12.5 תהליך גרם-שמידט: בניית בסיס אורתוגונלי ואורתונורמלי לכל תת-מרחב', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button><!-- YT-SIDEBAR-BTN --><a href="https://www.youtube.com/watch?v=RuetnJMW7pc&list=PLUs3SJxRuDmw" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="video-btn-hint" title="צפייה בסרטון הסיכום ב-YouTube (12.5)" aria-label="סרטון סיכום ב-YouTube (12.5)"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg></a></div></div><!-- PART 2 IN SIDEBAR --><hr class="part-divider"/><div class="nav-group-box-p2"><div class="nav-group-header-part2"><div class="nav-group-title" id="sidebar-group-title-2"><span>🏛️</span><span>חלק ב': העריכה המתמטית וההוכחות <span class="bidi-ltr" dir="ltr">(12.1–12.5)</span></span></div><div class="nav-group-desc" id="sidebar-group-desc-2">
  ההוכחות הפורמליות בפרק 12 מפורקות ל-4 שלבים מנומקים עם תרשים וסימולציה ייעודית.
 </div></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק ב הוכחות פורמליזם 12.1 תכונות המכפלה קושי שוורץ המשולש 12.1.2 12.1.4 12.1.8"><button class="nav-btn" id="btn-tab-p2-1" onclick="showTab('tab-p2-1')" type="button"><span>🏛️ 2.1 הוכחות תכונות המכפלה, קושי-שוורץ והמשולש <span class="bidi-ltr" dir="ltr">(12.1)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p2-1', '2.1 עריכה מתמטית והוכחות מלאות: סעיף 12.1', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק ב הוכחות 12.2 ניצבות פיתגורס טענה 12.2.3 המשלים האורתוגונלי"><button class="nav-btn" id="btn-tab-p2-2" onclick="showTab('tab-p2-2')" type="button"><span>🏛️ 2.2 הוכחות ניצבות, פיתגורס, טענה 12.2.3 ו-$U^\perp$ <span class="bidi-ltr" dir="ltr">(12.2)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p2-2', '2.2 עריכה מתמטית והוכחות מלאות: סעיף 12.2', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק ב הוכחות 12.3 טענה 12.3.1 משפט הפירוק האורתוגונלי 12.3.2 מערכת גראם"><button class="nav-btn" id="btn-tab-p2-3" onclick="showTab('tab-p2-3')" type="button"><span>🏛️ 2.3 הוכחות טענה 12.3.1, משפט 12.3.2 ומערכת גראם <span class="bidi-ltr" dir="ltr">(12.3)</span></span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p2-3', '2.3 עריכה מתמטית והוכחות מלאות: סעיף 12.3', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק ב הוכחות 12.4 משפטים 12.4.2 12.4.4 12.4.5 מסקנה 12.4.6 קרונקר פרסוול"><button class="nav-btn" id="btn-tab-p2-4" onclick="showTab('tab-p2-4')" type="button"><span>🏛️ 2.4 הוכחות משפטים 12.4.2, 12.4.4, 12.4.5 ומסקנה 12.4.6</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p2-4', '2.4 עריכה מתמטית והוכחות מלאות: סעיף 12.4', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div><div class="relative group/nav mb-1 nav-item-row" data-keywords="חלק ב הוכחות 12.5 למה 12.5.1 משפט 12.5.2 גרם שמידט שאלות 12.5.3 12.5.4"><button class="nav-btn" id="btn-tab-p2-5" onclick="showTab('tab-p2-5')" type="button"><span>🏛️ 2.5 הוכחות למה 12.5.1, משפט 12.5.2 ושאלות 12.5.3–4</span></button><button class="q-btn-hint absolute left-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-lg bg-white/95 hover:bg-indigo-600 hover:text-white text-indigo-800 border border-indigo-300 flex items-center justify-center text-xs shadow-xs transition-all z-20 cursor-pointer" onclick="showQuestions('tab-p2-5', '2.5 עריכה מתמטית והוכחות מלאות: סעיף 12.5', event)" title="5 שאלות פתוחות ו-5 שאלות אמריקאיות" type="button">❓</button></div></div><!-- PART 3 IN SIDEBAR --><hr class="part-divider"/><div class="nav-group-box-p3"><div class="nav-group-header-part3"><div class="nav-group-title" id="sidebar-group-title-3"><span>🧩</span><span>חלק ג': כל התרגילים, תוספות ומסע השאלות</span></div><div class="nav-group-desc" id="sidebar-group-desc-3">
  כל הדוגמאות ו-30 שאלות היסוד בפרק 12 + תרגילי הרחבה + מסע שאלות אינטגרטיבי (תחנות 1–10).
@@ -1103,7 +1119,54 @@ svg.bespoke-svg-aid, svg[id^="svg-main-"], #sim-stage-svg{max-width:100%;height:
 </div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><div>בעזרת אי-שוויון קושי-שוורץ ופתיחת הריבוע $\|a+b\|^2 = \|a\|^2 + 2(a\cdot b) + \|b\|^2$, נגזור כעת את אי-שוויון המשולש במרחב האוקלידי.</div></div><article class="theorems-item-card"><div class="flex items-center justify-between gap-2 flex-wrap mb-3 pb-2.5 border-b border-indigo-100"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-xs font-extrabold">אי-שוויון המשולש (12.1.8)</span><h3 class="text-base md:text-lg font-black text-indigo-950">אי-שוויון המשולש במרחב האוקלידי: $\|a + b\| \le \|a\| + \|b\|$</h3></div><div class="flex items-center gap-2 shrink-0"><span class="text-[11px] font-bold text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full border border-indigo-200/80">פריט 6 מתוך 6</span><button class="sim-circle-btn shrink-0" onclick="openSimModal('sim-item-12-1-triangle', 1, 0)" title="פתח מעבדת 3 ניסויים (sim-item-12-1-triangle)" type="button"><svg class="w-8 h-8" data-icon-id="icon-11" fill="none" viewbox="0 0 40 40"><circle cx="20" cy="20" fill="#fbf4df" r="16.3" stroke="#b47814" stroke-dasharray="4 2" stroke-width="1.8"></circle><line stroke="#b47814" stroke-linecap="round" stroke-width="2.3" x1="20" x2="16.6" y1="20" y2="31.0"></line><line stroke="#87550d" stroke-linecap="round" stroke-width="2.1" x1="20" x2="29.4" y1="20" y2="24.8"></line><line stroke="#f59e0b" stroke-dasharray="2 2" stroke-width="1.3" x1="29.4" x2="16.6" y1="24.8" y2="31.0"></line><circle cx="16.6" cy="31.0" fill="#b47814" r="2.3"></circle><circle cx="29.4" cy="24.8" fill="#87550d" r="2.1"></circle><circle cx="20" cy="20" fill="#2e1a05" r="1.8"></circle></svg></button></div></div><div class="theorems-statement-box">
  לכל $a, b \in \mathbb{R}^n$ מתקיים האי-שוויון:<br/>$$(*) \qquad \|a + b\| \le \|a\| + \|b\|$$האי-שוויון $(*)$ מכונה <strong>אי-שוויון המשולש</strong>.
 </div><div class="theorems-brief-explain"><strong class="text-indigo-950">💡 הסבר תמציתי:</strong> אי-שוויון המשולש מבטא אלגברית את העיקרון הגיאומטרי שאורך צלע אחת במשולש אינו עולה על סכום אורכי שתי הצלעות האחרות. ההוכחה נובעת ישירות מאי-שוויון קושי-שוורץ על-ידי החסימה $\|a+b\|^2 = \|a\|^2 + 2(a\cdot b) + \|b\|^2 \le (\|a\| + \|b\|)^2$ והוצאת שורש ריבועי.
-</div></article></div></div><div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><div></div><button class="subchapter-sky-btn" onclick="showTab('tab-p1-2')" type="button"><span>הבא: 1.2 אורתוגונליות, משפט פיתגורס והמשלים הניצב (12.2)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p1-2"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100/90 via-indigo-50/80 to-violet-50/80 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק ראשון: הגדרות, למות ומשפטים • יחידה 1.2 (סעיף 12.2)</h2><p class="text-xs text-slate-700">הגדרה 12.2.1 ($a \perp b$), אלכסוני מלבן ומשפט פיתגורס ב-$\mathbb{R}^n$, הגדרה 12.2.2 ($v \perp U$), טענה 12.2.3 (בדיקה על קבוצה פורשת) והגדרה 12.2.4 (המשלים האורתוגונלי $U^\perp$)</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p2-2')" type="button">
+</div></article></div></div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 12.1</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    12.1 המכפלה הסקלרית, נורמה, זווית וקושי-שוורץ (12.1)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=BKHeYRE59o0&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="BKHeYRE59o0"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="12.1 המכפלה הסקלרית, נורמה, זווית וקושי-שוורץ (12.1) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="12.1 המכפלה הסקלרית, נורמה, זווית וקושי-שוורץ (12.1) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+<div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><div></div><button class="subchapter-sky-btn" onclick="showTab('tab-p1-2')" type="button"><span>הבא: 1.2 אורתוגונליות, משפט פיתגורס והמשלים הניצב (12.2)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p1-2"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100/90 via-indigo-50/80 to-violet-50/80 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק ראשון: הגדרות, למות ומשפטים • יחידה 1.2 (סעיף 12.2)</h2><p class="text-xs text-slate-700">הגדרה 12.2.1 ($a \perp b$), אלכסוני מלבן ומשפט פיתגורס ב-$\mathbb{R}^n$, הגדרה 12.2.2 ($v \perp U$), טענה 12.2.3 (בדיקה על קבוצה פורשת) והגדרה 12.2.4 (המשלים האורתוגונלי $U^\perp$)</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p2-2')" type="button">
 להוכחות ולעריכה המלאה (חלק ב') 🏛️
 </button><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p3-2')" type="button">
 לתרגילים ולדוגמאות (חלק ג') 🧩
@@ -1219,7 +1282,54 @@ svg.bespoke-svg-aid, svg[id^="svg-main-"], #sim-stage-svg{max-width:100%;height:
 </div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><div>כעת נאגד את כל הווקטורים ב-$\mathbb{R}^n$ הניצבים לתת-מרחב נתון $U$ לקבוצה אחת, ונגדיר באמצעותם את המשלים האורתוגונלי $U^\perp$.</div></div><article class="theorems-item-card"><div class="flex items-center justify-between gap-2 flex-wrap mb-3 pb-2.5 border-b border-indigo-100"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-xs font-extrabold">הגדרה 12.2.4</span><h3 class="text-base md:text-lg font-black text-indigo-950">הגדרה 12.2.4: המשלים האורתוגונלי (המשלים הניצב) $U^\perp$</h3></div><div class="flex items-center gap-2 shrink-0"><span class="text-[11px] font-bold text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full border border-indigo-200/80">פריט 5 מתוך 5</span><button class="sim-circle-btn shrink-0" onclick="openSimModal('sim-item-12-2-4', 1, 0)" title="פתח מעבדת 3 ניסויים (sim-item-12-2-4)" type="button"><svg class="w-8 h-8" data-icon-id="icon-21" fill="none" viewbox="0 0 40 40"><circle cx="20" cy="20" fill="#fbf4df" r="15.5" stroke="#b45309" stroke-dasharray="2 2" stroke-width="1.8"></circle><line stroke="#b45309" stroke-linecap="round" stroke-width="2.3" x1="20" x2="13.7" y1="20" y2="10.4"></line><line stroke="#b47814" stroke-linecap="round" stroke-width="2.1" x1="20" x2="10.3" y1="20" y2="24.1"></line><line stroke="#f59e0b" stroke-dasharray="2 2" stroke-width="1.3" x1="10.3" x2="13.7" y1="24.1" y2="10.4"></line><circle cx="13.7" cy="10.4" fill="#b45309" r="2.3"></circle><circle cx="10.3" cy="24.1" fill="#b47814" r="2.1"></circle><circle cx="20" cy="20" fill="#2e1a05" r="1.8"></circle></svg></button></div></div><div class="theorems-statement-box">
  יהי $U$ תת-מרחב של $\mathbb{R}^n$. אוסף כל הווקטורים ב-$\mathbb{R}^n$ שהם אורתוגונליים ל-$U$ מכונה <strong>המשלים האורתוגונלי</strong> (או <strong>המשלים הניצב</strong>) של $U$, וסימונו $U^\perp$. כלומר:<br/>$$U^\perp = \{v \in \mathbb{R}^n \mid \forall u \in U,\; v \cdot u = 0\}$$
 </div><div class="theorems-brief-explain"><strong class="text-indigo-950">💡 הסבר תמציתי:</strong> המשלים האורתוגונלי $U^\perp$ הוא תמיד תת-מרחב של $\mathbb{R}^n$, והחיתוך שלו עם $U$ מכיל את וקטור האפס בלבד ($U \cap U^\perp = \{0\}$). לפי טענה 12.2.3, אם $U = \operatorname{Sp}\{u_1, \dots, u_k\}$, אזי $v \in U^\perp$ אם ורק אם מתקיימות $k$ המשוואות $v \cdot u_1 = 0, \dots, v \cdot u_k = 0$.
-</div></article></div></div><div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><button class="subchapter-sky-btn" onclick="showTab('tab-p1-1')" type="button"><span>→</span><span>הקודם: 1.1 המכפלה הסקלרית, נורמה, זווית וקושי-שוורץ (12.1)</span></button><button class="subchapter-sky-btn" onclick="showTab('tab-p1-3')" type="button"><span>הבא: 1.3 מערכות משוואות, הפירוק האורתוגונלי וההיטל (12.3)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p1-3"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100/90 via-indigo-50/80 to-violet-50/80 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק ראשון: הגדרות, למות ומשפטים • יחידה 1.3 (סעיף 12.3)</h2><p class="text-xs text-slate-700">טענה 12.3.1 ($\operatorname{Null}(A) = (\operatorname{Row} A)^\perp$), אלגוריתם למציאת $U^\perp$, משפט 12.3.2 ($\mathbb{R}^n = U \oplus U^\perp$ ו-$(U^\perp)^\perp = U$), והגדרת ההיטל האורתוגונלי באמצעות מערכת גראם</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p2-3')" type="button">
+</div></article></div></div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 12.2</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    12.2 אורתוגונליות, משפט פיתגורס והמשלים הניצב $U^\perp$ (12.2)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=nvUpw2Wdn4Y&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="nvUpw2Wdn4Y"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="12.2 אורתוגונליות, משפט פיתגורס והמשלים הניצב U^\perp (12.2) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="12.2 אורתוגונליות, משפט פיתגורס והמשלים הניצב U^\perp (12.2) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+<div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><button class="subchapter-sky-btn" onclick="showTab('tab-p1-1')" type="button"><span>→</span><span>הקודם: 1.1 המכפלה הסקלרית, נורמה, זווית וקושי-שוורץ (12.1)</span></button><button class="subchapter-sky-btn" onclick="showTab('tab-p1-3')" type="button"><span>הבא: 1.3 מערכות משוואות, הפירוק האורתוגונלי וההיטל (12.3)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p1-3"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100/90 via-indigo-50/80 to-violet-50/80 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק ראשון: הגדרות, למות ומשפטים • יחידה 1.3 (סעיף 12.3)</h2><p class="text-xs text-slate-700">טענה 12.3.1 ($\operatorname{Null}(A) = (\operatorname{Row} A)^\perp$), אלגוריתם למציאת $U^\perp$, משפט 12.3.2 ($\mathbb{R}^n = U \oplus U^\perp$ ו-$(U^\perp)^\perp = U$), והגדרת ההיטל האורתוגונלי באמצעות מערכת גראם</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p2-3')" type="button">
 להוכחות ולעריכה המלאה (חלק ב') 🏛️
 </button><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p3-3')" type="button">
 לתרגילים ולדוגמאות (חלק ג') 🧩
@@ -1301,7 +1411,54 @@ svg.bespoke-svg-aid, svg[id^="svg-main-"], #sim-stage-svg{max-width:100%;height:
 </div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><div>מאחר ש-$\mathbb{R}^n = U \oplus U^\perp$ הוא סכום ישר, לכל וקטור $a \in \mathbb{R}^n$ קיימת הצגה יחידה $a = u + v$ ($u \in U,\; v \in U^\perp$), המגדירה את ההיטל האורתוגונלי ומערכת משוואות גראם.</div></div><article class="theorems-item-card"><div class="flex items-center justify-between gap-2 flex-wrap mb-3 pb-2.5 border-b border-indigo-100"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-xs font-extrabold">היטל אורתוגונלי (12.3)</span><h3 class="text-base md:text-lg font-black text-indigo-950">ההיטל האורתוגונלי של וקטור $a$ על תת-מרחב $U$ ומערכת משוואות גראם</h3></div><div class="flex items-center gap-2 shrink-0"><span class="text-[11px] font-bold text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full border border-indigo-200/80">פריט 3 מתוך 3</span><button class="sim-circle-btn shrink-0" onclick="openSimModal('sim-item-12-3-proj', 1, 0)" title="פתח מעבדת 3 ניסויים (sim-item-12-3-proj)" type="button"><svg class="w-8 h-8" data-icon-id="icon-27" fill="none" viewbox="0 0 40 40"><circle cx="20" cy="20" fill="#fbf4df" r="15.5" stroke="#b45309" stroke-dasharray="2 2" stroke-width="1.8"></circle><line stroke="#b45309" stroke-linecap="round" stroke-width="2.3" x1="20" x2="18.2" y1="20" y2="31.4"></line><line stroke="#b47814" stroke-linecap="round" stroke-width="2.1" x1="20" x2="30.5" y1="20" y2="20.7"></line><line stroke="#f59e0b" stroke-dasharray="2 2" stroke-width="1.3" x1="30.5" x2="18.2" y1="20.7" y2="31.4"></line><circle cx="18.2" cy="31.4" fill="#b45309" r="2.3"></circle><circle cx="30.5" cy="20.7" fill="#b47814" r="2.1"></circle><circle cx="20" cy="20" fill="#2e1a05" r="1.8"></circle></svg></button></div></div><div class="theorems-statement-box">
  בהינתן תת-מרחב $U$ של $\mathbb{R}^n$, ניתן להציג כל וקטור $a \in \mathbb{R}^n$ באופן <strong>יחיד</strong> כסכום:<br/>$$(*) \qquad a = u + v, \qquad u \in U, \quad v \in U^\perp$$הווקטור $u$ המופיע ב-$(*)$ מכונה <strong>ההיטל האורתוגונלי של $a$ על $U$</strong>.<br/>אם $(u_1, \dots, u_k)$ הוא בסיס של $U$, אזי מקדמי ההיטל $u = \sum_{j=1}^k t_j u_j$ מתקבלים כפתרון היחיד של מערכת המשוואות:<br/>$$\sum_{j=1}^k (u_i \cdot u_j) t_j = a \cdot u_i \qquad (i = 1, \dots, k)$$
 </div><div class="theorems-brief-explain"><strong class="text-indigo-950">💡 הסבר תמציתי:</strong> ההיטל האורתוגונלי $u$ הוא 'הצל' שמטיל הווקטור $a$ על תת-המרחב $U$ כאשר יורדים מ-$a$ בניצב אל $U$, והוא הווקטור הקרוב ביותר ל-$a$ בתוך $U$. כאשר הבסיס של $U$ אינו אורתוגונלי, מוצאים את מקדמי ההיטל $t_1, \dots, t_k$ על-ידי פתרון מערכת משוואות גראם $(u - a) \cdot u_i = 0$.
-</div></article></div></div><div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><button class="subchapter-sky-btn" onclick="showTab('tab-p1-2')" type="button"><span>→</span><span>הקודם: 1.2 אורתוגונליות, משפט פיתגורס והמשלים הניצב (12.2)</span></button><button class="subchapter-sky-btn" onclick="showTab('tab-p1-4')" type="button"><span>הבא: 1.4 בסיסים אורתוגונליים ואורתונורמליים ונוסחת ההיטל (12.4)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p1-4"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100/90 via-indigo-50/80 to-violet-50/80 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק ראשון: הגדרות, למות ומשפטים • יחידה 1.4 (סעיף 12.4)</h2><p class="text-xs text-slate-700">הדלתא של קרונקר $\delta_{ij}$, הגדרה 12.4.1 (קבוצה אורתוגונלית/אורתונורמלית ונרמול), משפט 12.4.2 (אי-תלות), הגדרות 12.4.3–12.4.3', משפטים 12.4.4–12.4.5 ומסקנה 12.4.6</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p2-4')" type="button">
+</div></article></div></div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 12.3</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    12.3 מערכות משוואות, הפירוק האורתוגונלי וההיטל (12.3)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=MOaeA9-FX9A&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="MOaeA9-FX9A"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="12.3 מערכות משוואות, הפירוק האורתוגונלי וההיטל (12.3) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="12.3 מערכות משוואות, הפירוק האורתוגונלי וההיטל (12.3) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+<div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><button class="subchapter-sky-btn" onclick="showTab('tab-p1-2')" type="button"><span>→</span><span>הקודם: 1.2 אורתוגונליות, משפט פיתגורס והמשלים הניצב (12.2)</span></button><button class="subchapter-sky-btn" onclick="showTab('tab-p1-4')" type="button"><span>הבא: 1.4 בסיסים אורתוגונליים ואורתונורמליים ונוסחת ההיטל (12.4)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p1-4"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100/90 via-indigo-50/80 to-violet-50/80 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק ראשון: הגדרות, למות ומשפטים • יחידה 1.4 (סעיף 12.4)</h2><p class="text-xs text-slate-700">הדלתא של קרונקר $\delta_{ij}$, הגדרה 12.4.1 (קבוצה אורתוגונלית/אורתונורמלית ונרמול), משפט 12.4.2 (אי-תלות), הגדרות 12.4.3–12.4.3', משפטים 12.4.4–12.4.5 ומסקנה 12.4.6</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p2-4')" type="button">
 להוכחות ולעריכה המלאה (חלק ב') 🏛️
 </button><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p3-4')" type="button">
 לתרגילים ולדוגמאות (חלק ג') 🧩
@@ -1463,7 +1620,54 @@ svg.bespoke-svg-aid, svg[id^="svg-main-"], #sim-stage-svg{max-width:100%;height:
 </div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><div>כעת ניישם את נוסחת הקואורדינטות לבסיס אורתוגונלי של תת-מרחב $U \subseteq \mathbb{R}^n$, ונקבל במסקנה 12.4.6 נוסחה מפורשת להיטל האורתוגונלי.</div></div><article class="theorems-item-card"><div class="flex items-center justify-between gap-2 flex-wrap mb-3 pb-2.5 border-b border-indigo-100"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-xs font-extrabold">מסקנה 12.4.6</span><h3 class="text-base md:text-lg font-black text-indigo-950">מסקנה 12.4.6: נוסחת ההיטל האורתוגונלי באמצעות בסיס אורתוגונלי</h3></div><div class="flex items-center gap-2 shrink-0"><span class="text-[11px] font-bold text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full border border-indigo-200/80">פריט 7 מתוך 7</span><button class="sim-circle-btn shrink-0" onclick="openSimModal('sim-item-12-4-6', 1, 0)" title="פתח מעבדת 3 ניסויים (sim-item-12-4-6)" type="button"><svg class="w-8 h-8" data-icon-id="icon-41" fill="none" viewbox="0 0 40 40"><circle cx="20" cy="20" fill="#fbf4df" r="16.3" stroke="#b47814" stroke-dasharray="4 2" stroke-width="1.8"></circle><line stroke="#b47814" stroke-linecap="round" stroke-width="2.3" x1="20" x2="11.6" y1="20" y2="27.8"></line><line stroke="#87550d" stroke-linecap="round" stroke-width="2.1" x1="20" x2="25.7" y1="20" y2="28.8"></line><line stroke="#f59e0b" stroke-dasharray="2 2" stroke-width="1.3" x1="25.7" x2="11.6" y1="28.8" y2="27.8"></line><circle cx="11.6" cy="27.8" fill="#b47814" r="2.3"></circle><circle cx="25.7" cy="28.8" fill="#87550d" r="2.1"></circle><circle cx="20" cy="20" fill="#2e1a05" r="1.8"></circle></svg></button></div></div><div class="theorems-statement-box">
  יהי $U \subseteq \mathbb{R}^n$ תת-מרחב שונה מאפס, ויהי $(u_1, \dots, u_k)$ בסיס אורתוגונלי של $U$, ו-$a \in \mathbb{R}^n$. אזי ההיטל האורתוגונלי של $a$ על $U$ הוא הווקטור:<br/>$$P_U(a) = \sum_{i=1}^k \frac{a \cdot u_i}{\|u_i\|^2} u_i$$
 </div><div class="theorems-brief-explain"><strong class="text-indigo-950">💡 הסבר תמציתי:</strong> מסקנה זו מחליפה את מערכת משוואות גראם בנוסחה מפורשת: כאשר נתון בסיס אורתוגונלי של $U$, כל רכיב בהיטל מחושב בנפרד כ-$\frac{a \cdot u_i}{\|u_i\|^2} u_i$. אם הבסיס $(u_1, \dots, u_k)$ הוא אורתונורמלי ($\|u_i\|=1$), הנוסחה מתפשטת עוד יותר לצורה $P_U(a) = \sum_{i=1}^k (a \cdot u_i) u_i$.
-</div></article></div></div><div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><button class="subchapter-sky-btn" onclick="showTab('tab-p1-3')" type="button"><span>→</span><span>הקודם: 1.3 מערכות משוואות, הפירוק האורתוגונלי וההיטל (12.3)</span></button><button class="subchapter-sky-btn" onclick="showTab('tab-p1-5')" type="button"><span>הבא: 1.5 תהליך גרם-שמידט ובניית בסיס אורתוגונלי (12.5)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p1-5"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100/90 via-indigo-50/80 to-violet-50/80 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק ראשון: הגדרות, למות ומשפטים • יחידה 1.5 (סעיף 12.5)</h2><p class="text-xs text-slate-700">למה 12.5.1 (v = a - P(a)), משפט 12.5.2 (קיום בסיס אורתוגונלי ותהליך גרם-שמידט), תכסיס סילוק השברים, הפעלה על קבוצה תלויה לינארית והשלמה לבסיס</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p2-5')" type="button">
+</div></article></div></div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 12.4</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    12.4 בסיסים אורתוגונליים ואורתונורמליים ונוסחת ההיטל (12.4)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=E5tnzcX7zCc&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="E5tnzcX7zCc"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="12.4 בסיסים אורתוגונליים ואורתונורמליים ונוסחת ההיטל (12.4) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="12.4 בסיסים אורתוגונליים ואורתונורמליים ונוסחת ההיטל (12.4) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+<div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><button class="subchapter-sky-btn" onclick="showTab('tab-p1-3')" type="button"><span>→</span><span>הקודם: 1.3 מערכות משוואות, הפירוק האורתוגונלי וההיטל (12.3)</span></button><button class="subchapter-sky-btn" onclick="showTab('tab-p1-5')" type="button"><span>הבא: 1.5 תהליך גרם-שמידט ובניית בסיס אורתוגונלי (12.5)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p1-5"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100/90 via-indigo-50/80 to-violet-50/80 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-black text-xl shadow-sm">א'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק ראשון: הגדרות, למות ומשפטים • יחידה 1.5 (סעיף 12.5)</h2><p class="text-xs text-slate-700">למה 12.5.1 (v = a - P(a)), משפט 12.5.2 (קיום בסיס אורתוגונלי ותהליך גרם-שמידט), תכסיס סילוק השברים, הפעלה על קבוצה תלויה לינארית והשלמה לבסיס</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p2-5')" type="button">
 להוכחות ולעריכה המלאה (חלק ב') 🏛️
 </button><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p3-5')" type="button">
 לתרגילים ולדוגמאות (חלק ג') 🧩
@@ -1532,7 +1736,54 @@ svg.bespoke-svg-aid, svg[id^="svg-main-"], #sim-stage-svg{max-width:100%;height:
 </div><div class="theorems-brief-explain"><strong class="text-indigo-950">💡 הסבר תמציתי:</strong> משפט גרם-שמידט מבטיח שלכל תת-מרחב של $\mathbb{R}^n$ קיים בסיס אורתוגונלי (ולאחר נרמול — בסיס אורתונורמלי), ומספק אלגוריתם מפורש לבנייתו. בכל שלב מחסרים מהווקטור הבא $u_{i+1}$ את ההיטל שלו על תת-המרחב שנפרש על-ידי הווקטורים האורתוגונליים שכבר נבנו $u_1^*, \dots, u_i^*$.
 </div></article><div class="theorems-connector"><span class="theorems-connector-dot"></span><div>לסיום הפרק ננסח את שלושת העקרונות המעשיים הנובעים מתהליך גרם-שמידט: כפל בסקלר לסילוק שברים, סינון קבוצה תלויה והשלמה לבסיס אורתוגונלי.</div></div><article class="theorems-item-card"><div class="flex items-center justify-between gap-2 flex-wrap mb-3 pb-2.5 border-b border-indigo-100"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-xs font-extrabold">מסקנות גרם-שמידט (12.5)</span><h3 class="text-base md:text-lg font-black text-indigo-950">מסקנות תהליך גרם-שמידט: כפל בסקלר, קבוצה תלויה והשלמה לבסיס אורתוגונלי</h3></div><div class="flex items-center gap-2 shrink-0"><span class="text-[11px] font-bold text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full border border-indigo-200/80">פריט 3 מתוך 3</span><button class="sim-circle-btn shrink-0" onclick="openSimModal('sim-item-12-5-tricks', 1, 0)" title="פתח מעבדת 3 ניסויים (sim-item-12-5-tricks)" type="button"><svg class="w-8 h-8" data-icon-id="icon-47" fill="none" viewbox="0 0 40 40"><circle cx="20" cy="20" fill="#fbf4df" r="16.3" stroke="#b47814" stroke-dasharray="4 2" stroke-width="1.8"></circle><line stroke="#b47814" stroke-linecap="round" stroke-width="2.3" x1="20" x2="31.5" y1="20" y2="19.8"></line><line stroke="#87550d" stroke-linecap="round" stroke-width="2.1" x1="20" x2="18.9" y1="20" y2="9.6"></line><line stroke="#f59e0b" stroke-dasharray="2 2" stroke-width="1.3" x1="18.9" x2="31.5" y1="9.6" y2="19.8"></line><circle cx="31.5" cy="19.8" fill="#b47814" r="2.3"></circle><circle cx="18.9" cy="9.6" fill="#87550d" r="2.1"></circle><circle cx="20" cy="20" fill="#2e1a05" r="1.8"></circle></svg></button></div></div><div class="theorems-statement-box"><strong>א. כפל בסקלר שונה מאפס:</strong> בשלב ה-$i$ של תהליך גרם-שמידט מותר להחליף את $u_i^*$ בכל כפולה סקלרית $\lambda u_i^*$ ($\lambda \neq 0$), שכן האורתוגונליות ותת-המרחב הנפרש $\operatorname{Sp}(\{u_1^*, \dots, u_i^*\})$ נשמרים.<br/><strong>ב. גרם-שמידט על קבוצה תלויה (12.5.3):</strong> אם מפעילים את התהליך על קבוצה פורשת תלויה לינארית, מתקבל $u_i^* = 0$ בדיוק כאשר $u_i$ תלוי בקודמיו; השמטת איברי האפס מניבה בסיס אורתוגונלי.<br/><strong>ג. השלמה לבסיס אורתוגונלי (12.5.4):</strong> השלמת בסיס אורתוגונלי $(u_1, \dots, u_k)$ של $U$ לבסיס של $\mathbb{R}^n$ והפעלת גרם-שמידט שומרת על $u_1^*=u_1, \dots, u_k^*=u_k$, ומייצרת מתוך הווקטורים הנוספים בסיס אורתוגונלי $(u_{k+1}^*, \dots, u_n^*)$ למשלים האורתוגונלי $U^\perp$.
 </div><div class="theorems-brief-explain"><strong class="text-indigo-950">💡 הסבר תמציתי:</strong> שלוש מסקנות אלו מאפשרות לבצע את תהליך גרם-שמידט ביעילות ללא שברים, לחלץ בסיס אורתוגונלי מתוך כל קבוצה פורשת גם אם אינה בת"ל, ולהשלים כל קבוצה אורתוגונלית לבסיס אורתוגונלי של המרחב כולו תוך קבלת בסיס ל-$U^\perp$.
-</div></article></div></div><div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><button class="subchapter-sky-btn" onclick="showTab('tab-p1-4')" type="button"><span>→</span><span>הקודם: 1.4 בסיסים אורתוגונליים ואורתונורמליים ונוסחת ההיטל (12.4)</span></button><button class="subchapter-sky-btn" onclick="showTab('tab-p2-1')" type="button"><span>הבא: 2.1 הוכחות תכונות המכפלה, קושי-שוורץ והמשולש (12.1)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p2-1"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100 via-sky-50 to-indigo-50 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-900 to-blue-700 text-white flex items-center justify-center font-black text-xl shadow-sm">ב'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק שני: העריכה המתמטית, הפורמליזם וההוכחות המלאות • יחידה 2.1 (סעיף 12.1)</h2><p class="text-xs text-slate-700">הייצוג המטריצי $a b^t$, הוכחת משפט 12.1.2 ושאלות 12.1.1–12.1.6, הוכחת אי-שוויון קושי-שוורץ (12.1.4), תנאי השוויון (12.1.7) ואי-שוויון המשולש (12.1.8)</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-sky-900 border border-sky-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p1-1')" type="button">
+</div></article></div></div>
+<!-- YT-VIDEO-SUMMARY-START -->
+<div class="video-summary-card bg-white rounded-3xl border border-indigo-200/90 shadow-sm overflow-hidden mt-8 mb-5">
+    <div class="px-5 py-4 md:px-6 md:py-4 bg-gradient-to-l from-indigo-50/90 via-white to-sky-50/70 border-b border-indigo-200/80 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            </div>
+            <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200 text-[11px] font-black">
+                        <span>🎬</span>
+                        <span>סרטון סיכום • תת-פרק 12.5</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500">צפייה ישירה בתוך האתר</span>
+                </div>
+                <h3 class="text-base md:text-lg font-black text-indigo-950 leading-snug mt-0.5">
+                    12.5 תהליך גרם-שמידט ובניית בסיס אורתוגונלי (12.5)
+                </h3>
+            </div>
+        </div>
+        <a href="https://www.youtube.com/watch?v=RuetnJMW7pc&list=PLUs3SJxRuDmw"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-red-600 text-red-600 hover:text-white border border-red-200 hover:border-red-600 text-xs font-extrabold shadow-2xs transition-all shrink-0 cursor-pointer">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.25v-6.5L15.45 12 10 15.25Z"/></svg>
+            <span>פתיחה ב-YouTube</span>
+            <span class="text-[11px]">↗</span>
+        </a>
+    </div>
+    <div class="p-4 md:p-5 bg-slate-50/70">
+        <div class="yt-player-slot relative w-full overflow-hidden rounded-2xl border border-indigo-200/80 shadow-md"
+            style="padding-top: 56.25%; background-color: #020617;"
+            data-yt-id="RuetnJMW7pc"
+            data-yt-list="PLUs3SJxRuDmw"
+            data-yt-title="12.5 תהליך גרם-שמידט ובניית בסיס אורתוגונלי (12.5) - סרטון סיכום">
+            <iframe
+                class="yt-summary-iframe absolute inset-0 w-full h-full border-0"
+                title="12.5 תהליך גרם-שמידט ובניית בסיס אורתוגונלי (12.5) - סרטון סיכום"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+<!-- YT-VIDEO-SUMMARY-END -->
+<div aria-label="ניווט בין תתי-פרקים" class="subchapter-nav-bar"><button class="subchapter-sky-btn" onclick="showTab('tab-p1-4')" type="button"><span>→</span><span>הקודם: 1.4 בסיסים אורתוגונליים ואורתונורמליים ונוסחת ההיטל (12.4)</span></button><button class="subchapter-sky-btn" onclick="showTab('tab-p2-1')" type="button"><span>הבא: 2.1 הוכחות תכונות המכפלה, קושי-שוורץ והמשולש (12.1)</span><span>←</span></button></div></section><section class="tab-content" id="tab-p2-1"><div class="formal-mode-view space-y-6"><div class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-indigo-100 via-sky-50 to-indigo-50 border-2 border-indigo-400/80 shadow-xs flex items-center justify-between flex-wrap gap-3"><div class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-900 to-blue-700 text-white flex items-center justify-center font-black text-xl shadow-sm">ב'</span><div><h2 class="text-sm md:text-base font-black text-indigo-950">חלק שני: העריכה המתמטית, הפורמליזם וההוכחות המלאות • יחידה 2.1 (סעיף 12.1)</h2><p class="text-xs text-slate-700">הייצוג המטריצי $a b^t$, הוכחת משפט 12.1.2 ושאלות 12.1.1–12.1.6, הוכחת אי-שוויון קושי-שוורץ (12.1.4), תנאי השוויון (12.1.7) ואי-שוויון המשולש (12.1.8)</p></div></div><div class="flex items-center gap-2 text-xs font-bold flex-wrap"><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-sky-900 border border-sky-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p1-1')" type="button">
 חזרה למשפטים ולהגדרות בחלק א' 💡
 </button><button class="px-3 py-1.5 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border border-indigo-300 shadow-2xs transition cursor-pointer" onclick="showTab('tab-p3-1')" type="button">
 למעבר לתרגילים בחלק ג' 🧩
@@ -3375,6 +3626,7 @@ window.QUESTIONS_BANK = {"tab-p1-1": {"title": "יחידה 12.1: מבוא — ה
 window.currentActiveTab = 'tab-p1-1';
 window.currentStudyMode = 'formal';
 function setStudyMode(mode) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
  if (mode !== 'formal' && mode !== 'eyelevel' && mode !== 'theorems') mode = 'formal';
  window.currentStudyMode = mode;
  document.body.setAttribute('data-study-mode', mode);
@@ -3455,6 +3707,7 @@ function handleEmptyChapterLink(ev, label) {
  }
 }
 function showTab(tabId) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
  if (!tabId) return;
  const target = document.getElementById(tabId);
  if (!target) return;
@@ -4913,6 +5166,7 @@ window.ALL_UNIT12_TABS = [
 
 const _origShowTab12 = window.showTab;
 window.showTab = function(tabId) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   const resultsBox = document.getElementById('sidebar-search-results');
   if (resultsBox) resultsBox.classList.add('hidden');
   if (typeof _origShowTab12 === 'function') {
@@ -4967,6 +5221,7 @@ const _MODE_BADGE_MAP12 = {
 };
 
 window.setStudyMode = function(mode, silent) {
+            if (typeof pauseAllSummaryVideos === "function") pauseAllSummaryVideos();
   const m = ['formal', 'eyelevel', 'theorems'].includes(mode) ? mode : 'formal';
   if (typeof _origSetStudyMode12 === 'function') {
     _origSetStudyMode12(m);
@@ -5147,5 +5402,79 @@ document.addEventListener('DOMContentLoaded', function() {
     <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js'
         data-cf-beacon='{"token": "992d4a3d73ba4c19a67f30e955491f0e"}'></script>
     <!-- End Cloudflare Web Analytics -->
+
+
+<script id="yt-summary-video-script">
+/* YT-VIDEO-SUMMARY-JS */
+function pauseAllSummaryVideos() {
+    document.querySelectorAll('.yt-summary-iframe').forEach(frame => {
+        try {
+            if (frame.contentWindow) {
+                frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*');
+            }
+        } catch (e) {}
+    });
+}
+
+function initYouTubeSummaryPlayers() {
+    const isHttpOrigin = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+        && window.location.origin && window.location.origin !== 'null';
+
+    document.querySelectorAll('.yt-player-slot[data-yt-id]').forEach(slot => {
+        const videoId = slot.getAttribute('data-yt-id');
+        const listId = slot.getAttribute('data-yt-list') || '';
+        const title = slot.getAttribute('data-yt-title') || 'סרטון סיכום';
+        const watchUrl = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId) + (listId ? '&list=' + encodeURIComponent(listId) : '');
+        const iframe = slot.querySelector('.yt-summary-iframe');
+
+        if (isHttpOrigin && iframe) {
+            const params = new URLSearchParams({
+                rel: '0',
+                enablejsapi: '1',
+                origin: window.location.origin
+            });
+            iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+            if (!iframe.getAttribute('src')) {
+                iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?' + params.toString();
+            }
+        } else if (!isHttpOrigin && !slot.dataset.ytFallbackReady) {
+            slot.dataset.ytFallbackReady = '1';
+            slot.innerHTML = '';
+            const link = document.createElement('a');
+            link.href = watchUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.className = 'group absolute inset-0 block w-full h-full overflow-hidden';
+            link.title = title;
+
+            const img = document.createElement('img');
+            img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/maxresdefault.jpg';
+            img.alt = title;
+            img.className = 'w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-300';
+            img.onerror = function() {
+                if (!this.dataset.fb) {
+                    this.dataset.fb = '1';
+                    this.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg';
+                }
+            };
+
+            const overlay = document.createElement('div');
+            overlay.className = 'absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/10 flex flex-col items-center justify-center p-4';
+            overlay.innerHTML = '<div class="w-16 h-12 md:w-20 md:h-14 rounded-2xl bg-red-600/95 group-hover:bg-red-600 group-hover:scale-110 text-white flex items-center justify-center shadow-2xl transition-all duration-200"><svg viewBox="0 0 24 24" class="w-8 h-8 md:w-10 md:h-10" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg></div><div class="mt-3 px-3 py-1 rounded-full bg-black/75 backdrop-blur-xs text-white text-xs font-bold border border-white/20 text-center">צפייה ב-YouTube</div>';
+
+            link.appendChild(img);
+            link.appendChild(overlay);
+            slot.appendChild(link);
+        }
+    });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initYouTubeSummaryPlayers);
+} else {
+    initYouTubeSummaryPlayers();
+}
+</script>
+
 </body>
 </html>
