@@ -272,12 +272,38 @@
     ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 
     /* Pure Exam Mode (100% Net Exam without Top Header or Sidebar) */
-    body.pure-exam-focus-mode #mainTopHeader {
+    body.pure-exam-focus-mode #mainTopHeader,
+    body.pure-exam-focus-mode #topHeaderPullDownBtn {
       display: none !important;
     }
     body.pure-exam-focus-mode #mainWorkspaceContainer {
       padding-top: 0.75rem !important;
       max-width: 68rem !important;
+    }
+
+    /* Collapsible Top Header & Floating Pull-Down Tab */
+    #mainTopHeader {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+    }
+    #mainTopHeader.header-collapsed-up {
+      transform: translateY(-105%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    #topHeaderPullDownBtn {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translate(-50%, -115%);
+      z-index: 60;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+    }
+    #topHeaderPullDownBtn.pull-btn-visible {
+      transform: translate(-50%, 0);
+      opacity: 1;
+      pointer-events: auto;
     }
 
     /* Topic Square Card Hover & Visual Polish */
@@ -881,7 +907,7 @@ html, body {
 </style>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23e11d48'%3E%3Cpath d='M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v6h6V5H5zm8 0v6h6V5h-6zm6 8h-6v6h6v-6zm-8 6v-6H5v6h6z'/%3E%3C/svg%3E">
 
-<script>(function(){if((location.protocol==="http:"||location.protocol==="https:")){var s=document.createElement("script");s.src="theme-manager.js";s.async=true;s.onerror=function(){};document.head.appendChild(s);}})();</script>
+<script src="theme-manager.js"></script>
 </head>
 <body class="min-h-screen flex flex-col">
 
@@ -893,33 +919,29 @@ html, body {
 
   <!-- Sticky Top Header (Auto-collapses upward on scroll down) -->
   <header id="mainTopHeader" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex items-center gap-3">
-        <div onclick="window.returnToExamsIndex()" class="cursor-pointer w-11 h-11 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-black text-[11px] tracking-tighter shrink-0 shadow-md shadow-blue-500/20 font-mono" title="חזרה לאינדקס הראשי">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap lg:flex-nowrap items-center justify-between gap-2.5">
+      <div class="flex items-center gap-3 min-w-0">
+        <div onclick="window.returnToExamsIndex()" class="cursor-pointer w-10 h-10 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-black text-[11px] tracking-tighter shrink-0 shadow-md shadow-blue-500/20 font-mono" title="חזרה לאינדקס הראשי">
           Ax=λx
         </div>
-        <div>
+        <div class="min-w-0">
           <div class="flex flex-wrap items-center gap-2">
-            <h1 class="text-base sm:text-lg font-black tracking-tight text-slate-900">אלגברה לינארית 1 (20109) – פורטל הכנה לבחינה</h1>
-            <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 text-[11px] font-extrabold">84 בחינות רשמיות (2014–2026) · 20 אלגוריתמים · 12 נושאי תרגול · הוכח או הפרך</span>
+            <h1 class="text-sm sm:text-base font-black tracking-tight text-slate-900 whitespace-nowrap">אלגברה לינארית 1 (20109) – פורטל הכנה לבחינה</h1>
+            <span class="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 text-[10.5px] font-extrabold whitespace-nowrap">84 בחינות (2014–2026) · 20 אלגוריתמים · 12 נושאים</span>
           </div>
         </div>
       </div>
 
-      <div class="flex items-center gap-2">
+      <div class="flex items-center gap-2 shrink-0">
         <div class="relative">
           <i class="fa-solid fa-magnifying-glass absolute right-3 top-2.5 text-slate-400 text-xs"></i>
-          <input id="globalMegaSearch" type="text" placeholder="חפש מועד, נושא, דטרמיננטה, לכסון, גרם-שמידט..." oninput="window.runGlobalMegaSearch(this.value)" class="bg-slate-50 border border-slate-200 text-slate-800 text-xs rounded-xl pr-8 pl-3.5 py-2 w-52 sm:w-68 focus:outline-none focus:border-blue-500 focus:bg-white transition" />
+          <input id="globalMegaSearch" type="text" placeholder="חפש מועד, נושא, דטרמיננטה, לכסון..." oninput="window.runGlobalMegaSearch(this.value)" class="bg-slate-50 border border-slate-200 text-slate-800 text-xs rounded-xl pr-8 pl-3 py-1.5 w-48 sm:w-56 focus:outline-none focus:border-blue-500 focus:bg-white transition" />
         </div>
-        <a href="index.html" title="חזרה לדף הבית של הקורס" class="px-2.5 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 text-xs font-extrabold transition flex items-center gap-1.5 whitespace-nowrap">
+        <a href="index.html" title="חזרה לדף הבית של הקורס" class="px-2.5 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 text-xs font-extrabold transition flex items-center gap-1.5 whitespace-nowrap">
           <i class="fa-solid fa-house text-[11px]"></i>
           <span class="hidden sm:inline">אתר הקורס</span>
         </a>
-        <a href="https://all-the-courses.pages.dev/" title="כל הקורסים" class="px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 text-xs font-extrabold transition flex items-center gap-1.5 whitespace-nowrap">
-          <i class="fa-solid fa-grid-2 fa-th-large text-[11px]"></i>
-          <span class="hidden sm:inline">כל הקורסים</span>
-        </a>
-        <button type="button" onclick="window.collapseTopHeaderManually()" title="קפל סרגל עליון למעלה" class="px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold transition flex items-center gap-1 cursor-pointer">
+        <button type="button" onclick="window.collapseTopHeaderManually()" title="קפל סרגל עליון למעלה" class="px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold transition flex items-center gap-1 cursor-pointer whitespace-nowrap">
           <i class="fa-solid fa-chevron-up text-[11px]"></i>
           <span class="hidden sm:inline">קפל סרגל</span>
         </button>
@@ -9786,6 +9808,7 @@ window.renderUnifiedAlgosView = function() {
 };
 
 </script>
-    <script>(function(){if((location.protocol==="http:"||location.protocol==="https:")){var a=document.createElement("script");a.src="ai_widget.js";a.async=true;a.onerror=function(){};document.body.appendChild(a);var c=document.createElement("script");c.type="module";c.src="https://static.cloudflareinsights.com/beacon.min.js";c.setAttribute("data-cf-beacon","{\"token\":\"992d4a3d73ba4c19a67f30e955491f0e\"}");c.onerror=function(){};document.body.appendChild(c);}})();</script>
+    <script src="ai_widget.js"></script>
+    <script>(function(){if(location.protocol==="https:"){var c=document.createElement("script");c.type="module";c.src="https://static.cloudflareinsights.com/beacon.min.js";c.setAttribute("data-cf-beacon","{\"token\":\"992d4a3d73ba4c19a67f30e955491f0e\"}");c.onerror=function(){};document.body.appendChild(c);}})();</script>
 </body>
 </html>
